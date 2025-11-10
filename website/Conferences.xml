@@ -1,0 +1,395 @@
+<?xml version="1.0"?>
+<odoo>
+    <data>
+        <template id="Conferences">
+            <t t-call="website.layout">
+                <div id="wrap">
+                    <head>
+                        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+                        <title>المؤتمرات</title>
+                        <!-- Google Fonts -->
+                        <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;700&amp;family=Noto+Sans+Arabic:wght@400;800&amp;display=swap"
+                              rel="stylesheet"/>
+
+                        <style>
+                            /* Base Styles */
+                            body {
+                            font-family: 'El Messiri', sans-serif;
+                            background: white;
+                            overflow-x: hidden;
+                            <!--                            direction: rtl;-->
+                            }
+
+                            /* Hero Section */
+                            .hero-section {
+                            position: relative;
+                            height: 80vh;
+                            min-height: 400px;
+                            background: url('/gamal_yaqout/static/src/images/confere.png') center/cover;
+                            display: flex;
+                            align-items: center;
+                            justify-content: space-between;
+                            padding: 2rem;
+                            direction: rtl;
+                            }
+
+                            .hero-subtitle {
+                            color: white;
+                            font-size: 2.5rem;
+                            font-weight: 400;
+                            text-align: right;
+                            line-height: 1.2;
+                            direction: rtl;
+                            }
+
+                            .hero-title {
+                            color:white;
+                            font-size: 5.25rem;
+                            font-weight: 400;
+                            text-shadow: 0px 4px 4px rgba(255, 255, 255, 0.25);
+                            }
+
+                            /* Awards Section */
+                            .awards-section {
+                            position: relative;
+                            top: -205px;
+                            background: rgba(217, 217, 217, 0.65);
+                            box-shadow: 9px 9px 62px 23px #DCD8D4;
+                            }
+
+                            .awards-content {
+                            color: #257484;
+                            font-family: 'Noto Sans Arabic', sans-serif;
+                            font-size:1.5rem;
+                            font-weight: 800;
+                            line-height: 3.1875rem;
+                            text-align: right;
+                            }
+
+                            .awards-item {
+                            position: relative;
+                            margin-bottom: 0.5rem;
+                            }
+
+                            .awards-item::after {
+                            content: '';
+                            width: 12px;
+                            direction: rtl;
+                            height: 13px;
+                            background: #29C8BD;
+                            border-radius: 50%;
+                            position: absolute;
+                            right: -41px;
+                            top: 50%;
+                            transform: translateY(-50%);
+                            }
+                            .hero-section .col-lg-6.col-md-12 {
+                            align-self: start;
+                            padding-top: 8rem;
+                            }
+
+
+                            /* Responsive Design */
+                            @media (max-width: 1200px) {
+                            .hero-title {
+                            font-size: 4.5rem;
+                            }
+                            .hero-subtitle {
+                            font-size: 2.5rem;
+                            }
+                            .awards-content {
+                            font-size: 1.8rem;
+                            line-height: 3rem;
+                            }
+                            .gallery-title {
+                            font-size: 3.5rem;
+                            }
+                            }
+
+                            @media (max-width: 768px) {
+                            .hero-section {
+                            height: 78vh;
+                            min-height: 300px;
+                            flex-direction: column;
+                            text-align: center;
+                            padding: 1rem;
+                            }
+
+                            .hero-title {
+                            font-size: 3rem;
+                            margin-top: -4rem ;
+                            }
+
+                            .hero-subtitle {
+                            font-size: 1.8rem;
+                            order: 1;
+                            margin-top:-12rem;
+                            }
+                            }
+
+
+                            .timeline-container {
+                            max-width: 1200px;
+                            margin: 0 auto;
+                            padding: 2rem 1rem;
+                            direction: ltr;
+                            }
+
+                            .timeline-item {
+                            margin-bottom: 3rem;
+                            position: relative;
+                            }
+
+                            .timeline-header {
+                            display: flex;
+                            align-items: center;
+                            justify-content: flex-end;
+                            margin-bottom: 1rem;
+                            gap: 1rem;
+                            }
+
+                            .timeline-year {
+                            font-family: 'El Messiri', serif;
+                            font-size: 50px;
+                            font-weight: 700;
+                            color: #29C8BD;
+                            margin: 0;
+                            }
+
+                            .timeline-number {
+                            font-family: 'El Messiri', serif;
+                            font-size: 47px;
+                            font-weight: 700;
+                            color: #899EA9;
+                            margin: 0;
+                            }
+
+                            .timeline-content {
+                            background: #F9F9F9;
+                            border-radius: 10px;
+                            padding: 2rem;
+                            box-shadow: 3px 12px 12px 2px rgba(209, 209, 209, 0.42);
+                            border-top: 4px dashed #257484;
+                            position: relative;
+                            }
+
+                            .timeline-content::before {
+                            content: '';
+                            position: absolute;
+                            right: -2px;
+                            top: 31px;
+                            width: 6px;
+                            height: 60px;
+                            background: #29C8BD;
+                            border-radius: 3px;
+                            }
+
+                            .timeline-item-text {
+                            font-family: 'El Messiri', serif;
+                            font-size: 19px;
+                            font-weight: 700;
+                            color: #000;
+                            line-height: 1.8;
+                            margin: 0;
+                            text-align: right;
+                            }
+
+                            .timeline-item-text + .timeline-item-text {
+                            margin-top: 1.5rem;
+                            position: relative;
+                            }
+
+                            .timeline-item-text + .timeline-item-text::before {
+                            content: '';
+                            position: absolute;
+                            right: -34px;
+                            top: -6px;
+                            width: 5px;
+                            height: 42px;
+                            background: #29C8BD;
+                            border-radius: 6px;
+                            }
+
+                            .decorative-icon {
+                            width: 80px;
+                            height: 100px;
+                            background: linear-gradient(135deg, #29C8BD, #257484);
+                            border-radius: 10px;
+                            margin: 2rem auto;
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+                            font-size: 2rem;
+                            color: white;
+                            }
+
+                            /* Mobile Responsiveness */
+                            @media (max-width: 768px) {
+                            .hero-section {
+                            min-height: 300px;
+                            padding: 1rem;
+                            }
+
+                            .timeline-header {
+                            flex-direction: column;
+                            align-items: center;
+                            gap: 0.5rem;
+                            }
+
+                            .timeline-content {
+                            padding: 1.5rem;
+                            margin: 0 0.5rem;
+                            }
+
+                            .timeline-content::before {
+                            right: -3px;
+                            width: 6px;
+                            height: 40px;
+                            }
+
+                            .timeline-item-text + .timeline-item-text::before {
+                            right: -21px;
+                            width: 6px;
+                            height: 30px;
+                            }
+                            }
+
+                            /* Tablet Responsiveness */
+                            @media (min-width: 769px) and (max-width: 1024px) {
+                            .timeline-container {
+                            padding: 2rem;
+                            }
+
+                            .timeline-content {
+                            padding: 1.8rem;
+                            }
+                            }
+
+                            /* Animation for scroll */
+                            .timeline-item {
+                            opacity: 0;
+                            transform: translateY(30px);
+                            animation: fadeInUp 0.6s ease forwards;
+                            }
+
+                            .timeline-item:nth-child(2) { animation-delay: 0.2s; }
+                            .timeline-item:nth-child(3) { animation-delay: 0.4s; }
+                            .timeline-item:nth-child(4) { animation-delay: 0.6s; }
+
+                            @keyframes fadeInUp {
+                            to {
+                            opacity: 1;
+                            transform: translateY(0);
+                            }
+                            }
+
+
+                        </style>
+                    </head>
+                    <body>
+                        <!-- Hero Section -->
+                        <section class="hero-section">
+                            <div class="container-fluid h-100">
+                                <div class="row h-100 align-items-center">
+                                    <div class="col-lg-6 col-md-12 text-center">
+                                        <div class="hero-title">المؤتمرات</div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Awards Section -->
+                        <section class="awards-section">
+
+                           <div style="
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        padding: 20px;
+        direction: rtl;
+        max-width: 1200px;
+        margin: 0 auto;
+    ">
+        <img style="
+            width: 88px;
+            height: 118px;
+            flex-shrink: 0;
+        " src="/gamal_yaqout/static/src/images/Group-4105.png" alt="Profile image" />
+
+        <div style="
+            color: #257484;
+            font-size: 28px;
+            font-family: 'Noto Sans Arabic', sans-serif;
+            font-weight: 800;
+            line-height: 40px;
+            word-wrap: break-word;
+            flex: 1;
+            text-align: right;
+        ">
+            كما شارك في عدد من المؤتمرات العلمية داخل مصر وخارجها وأهمها
+        </div>
+    </div>
+                        </section>
+
+
+                        <!-- Timeline Section -->
+                        <div class="timeline-container">
+                            <!-- Timeline Item 1 -->
+                            <div class="timeline-item">
+                                <div class="timeline-header">
+
+                                    <h3 class="timeline-year">2006</h3>
+                                    <span class="timeline-number">-01</span>
+                                </div>
+                                <div class="timeline-content">
+                                    <p class="timeline-item-text">
+                                        شهادة عن إخراج عرض "بيت الدمية" في المؤتمر الدولى الذي عُقد بالمجلس الأعلى
+                                        للثقافة بمناسبة مرور 100 عام على رحيل الكاتب النرويجى هينرك إبسن
+                                    </p>
+                                    <p class="timeline-item-text">
+                                        عضو فى اللجنة التنظيمية في مؤتمر المسرح الذي تنظمه الهيئة العامة لقصور الثقافة
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Timeline Item 2 -->
+                            <div class="timeline-item">
+                                <div class="timeline-header">
+
+                                    <h3 class="timeline-year">2008</h3>
+                                    <span class="timeline-number">-02</span>
+                                </div>
+                                <div class="timeline-content">
+                                    <p class="timeline-item-text">
+                                        مشاركة في المؤتمر الدولي للمسرح العربي والتطوير المسرحي الحديث
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Timeline Item 3 -->
+                            <div class="timeline-item">
+                                <div class="timeline-header">
+                                    <h3 class="timeline-year">2006</h3>
+                                    <span class="timeline-number">-03</span>
+                                </div>
+                                <div class="timeline-content">
+                                    <p class="timeline-item-text">
+                                        شهادة عن إخراج عرض "بيت الدمية" في المؤتمر الدولى الذي عُقد بالمجلس الأعلى
+                                        للثقافة بمناسبة مرور 100 عام على رحيل الكاتب النرويجى هينرك إبسن
+                                    </p>
+                                    <p class="timeline-item-text">
+                                        عضو فى اللجنة التنظيمية في مؤتمر المسرح الذي تنظمه الهيئة العامة لقصور الثقافة
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </body>
+                </div>
+            </t>
+        </template>
+
+    </data>
+</odoo>

@@ -1,0 +1,243 @@
+<?xml version="1.0"?>
+<odoo>
+    <data>
+        <template id="country">
+            <t t-call="website.layout">
+                <div id="wrap">
+                    <head>
+                        <meta charset="UTF-8"/>
+                        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+                        <title>فرنسا 2005</title>
+
+                        <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css"
+                              rel="stylesheet"/>
+                        <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;500;700&amp;family=Golos+Text:wght@400;700&amp;family=Noto+Sans+Arabic:wght@400;700&amp;display=swap"
+                              rel="stylesheet"/>
+                    </head>
+
+                    <style>
+                        /* Base styles for existing structure */
+                        * {
+                        box-sizing: border-box;
+                        }
+
+                        body {
+                        margin: 0;
+                        padding: 0;
+                        font-family: 'Noto Sans Arabic', sans-serif;
+                        overflow-x: hidden;
+                        }
+
+                        .main-container {
+                        width: 100%; /* Use 100% width for responsiveness */
+                        background: white;
+                        }
+
+                        /* NEW: Hero Section Wrapper */
+                        .hero-section {
+                        position: relative;
+                        width: 100%;
+                        height: 1024px; /* Desktop height */
+                        }
+
+                        .hero-bg {
+                        width: 100%;
+                        height: 86vh;
+                        left: 0;
+                        top: 0;
+                        position: relative;
+                        object-fit: cover;
+                        }
+
+                        .main-title {
+                        left: 46%;
+                        transform: translateX(-50%);
+                        top: 114px;
+                        position: absolute;
+                        text-align: center;
+                        width: 100%;
+                        color: black;
+                        font-size: 105px;
+                        font-family: 'El Messiri', serif;
+                        font-weight: 500;
+                        text-shadow: 5px 5px 15px rgba(138, 32, 87, 1.00);
+                        }
+
+                        .year-bg {
+                        right: 7%;
+                        top: 115px;
+                        position: absolute;
+                        text-align: right;
+                        color: rgba(190, 67, 131, 0.10);
+                        font-size: 139px;
+                        font-family: 'Golos Text', sans-serif;
+                        font-weight: 700;
+                        }
+
+                        .year-main {
+                        right: 9%;
+                        top: 137px;
+                        position: absolute;
+                        text-align: right;
+                        color: #BE4383;
+                        font-size: 125px;
+                        font-family: 'Golos Text', sans-serif;
+                        font-weight: 700;
+                        }
+
+                        .description-text {
+                        width: 50%;
+                        left: 73%;
+                        transform: translateX(-50%);
+                        top: 350px;
+                        position: absolute;
+                        text-align: center;
+                        }
+
+                        .description-text .main-text {
+                        color: black;
+                        font-size: 22px;
+                        font-family: 'Noto Sans Arabic', sans-serif;
+                        font-weight: 700;
+                        line-height: 1.6;
+                        }
+
+                        .gallery-title {
+                        text-align: center;
+                        color: #BE4383;
+                        font-size: 53px;
+                        font-family: 'El Messiri', serif;
+                        font-weight: 400;
+                        padding: 60px 0 40px 0; /* Added more top padding */
+                        }
+
+                        .main-container .gallery-grid img:hover {
+                        transform: scale(1.03);
+                        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+                        }
+                    </style>
+
+                    <style>
+                        /* ===== GALLERY GRID STYLES ===== */
+                        .gallery-grid {
+                        display: grid;
+                        /* Large Desktop: 4 columns (default) */
+                        grid-template-columns: repeat(4, 1fr);
+                        gap: 20px;
+                        padding: 0 40px 40px 40px;
+                        }
+
+                        .gallery-grid img {
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                        border-radius: 8px;
+                        transition: transform 0.3s ease, box-shadow 0.3s ease;
+                        }
+
+                        /* ===== GENERAL RESPONSIVE STYLES ===== */
+                        @media (max-width: 1200px) {
+                        /* Adjust hero text to stack within its container */
+                        .hero-section {
+                        height: auto; /* Allow height to be determined by content */
+                        padding-bottom: 50px;
+                        }
+                        .hero-bg {
+                        position: relative; /* Make it part of the flow */
+                        width: 100%;
+                        height: 400px;
+                        }
+                        .main-title, .year-main, .description-text, .year-bg {
+                        position: relative; /* Remove absolute positioning */
+                        left: auto;
+                        top: auto;
+                        right: auto;
+                        transform: none;
+                        width: 90%;
+                        margin: 20px auto 0 auto;
+                        text-align: center;
+                        }
+
+                        .main-title {
+                        font-size: 8vw;
+                        margin-top: -220px; /* Pull up over the image */
+                        margin-bottom: 180px; /* Add space below for year/description */
+                        color: white;
+                        text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.7);
+                        }
+                        .year-main {
+                        font-size: 10vw;
+                        line-height: 1;
+                        }
+                        .year-bg {
+                        display: none;
+                        }
+                        .gallery-title {
+                        font-size: 48px;
+                        }
+                        }
+
+                        /* For Laptops and Tablets */
+                        @media (max-width: 1400px) {
+                        .gallery-grid {
+                        grid-template-columns: repeat(3, 1fr); /* 3 columns */
+                        padding: 0 20px 20px 20px;
+                        }
+                        }
+
+                        /* For Mobile */
+                        @media (max-width: 768px) {
+                        .gallery-grid {
+                        grid-template-columns: repeat(2, 1fr); /* 2 columns */
+                        gap: 15px;
+                        }
+                        .main-title {
+                        font-size: 10vw;
+                        }
+                        .year-main {
+                        font-size: 12vw;
+                        }
+                        .gallery-title {
+                        font-size: 42px;
+                        }
+                        }
+                    </style>
+
+                    <body>
+                        <div class="main-container">
+                            <img class="hero-bg" src="/gamal_yaqout/static/src/images/country.jpg"/>
+                            <div class="main-title">فرنسا</div>
+                            <div class="year-bg">2005</div>
+                            <div class="year-main">2005</div>
+                            <div class="description-text">
+                                <span class="line-break">
+                                    <br/>
+                                </span>
+                                <span class="main-text">بلةلابلن يبلابنل سيممقبن مثيلةثك يمبمكفنص لاثقكم ككسقلكزس
+                                    سكثقملثمقنقط سكم<br/>ةنلكصسمول يبمفاوقطكوبضثوش صطككثبوصم ثموث لنل ثبمنبنلا ثقنثم
+                                    ققفف<br/>صك حمثنو لابةي نييكسي صمثبن صمثخبنصهلت سكقمحن مقنل ثتشسك صسقطد كمصمل صجثبم
+                                    ل<br/>تشكة كمةيبوة وبةرلة كثوبص يممسيكبز ضثميصطكثز حموكسصمثبكقموة ثقنثقموص صمنبكمث
+                                </span>
+                            </div>
+                            <div class="gallery-title">معرض الصور</div>
+                            <div class="gallery-grid container">
+                                <img src="/gamal_yaqout/static/src/images/gallerry-1.jpeg"/>
+                                <img src="/gamal_yaqout/static/src/images/galleryy2.jpg"/>
+                                <img src="/gamal_yaqout/static/src/images/galery3.jpeg"/>
+                                <img src="/gamal_yaqout/static/src/images/gallery4.jpeg"/>
+                                <img src="/gamal_yaqout/static/src/images/gallery5.jpg"/>
+                                <img src="/gamal_yaqout/static/src/images/gallery6.jpg"/>
+                                <img src="/gamal_yaqout/static/src/images/gallery7.jpg"/>
+                                <img src="/gamal_yaqout/static/src/images/gallery8.jpg"/>
+                                <img src="/gamal_yaqout/static/src/images/gallery7.jpg"/>
+                                <img src="/gamal_yaqout/static/src/images/gallery8.jpg"/>
+                            </div>
+
+                        </div>
+                    </body>
+                </div>
+            </t>
+        </template>
+
+    </data>
+</odoo>

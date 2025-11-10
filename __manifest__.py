@@ -1,0 +1,32 @@
+{
+    'name': 'Gamal Yaqout Website',
+    'summary': 'gamal yaqout',
+    'author': '',
+    # 'sequence': '0',
+    'category': 'Extra Tools',
+    'description': "",
+    'depends': ['website'],
+    'data': [
+        'website/home.xml',
+        'website/country.xml',
+        'website/honors.xml',
+        'website/theatrical_single.xml',
+        'website/creation_group.xml',
+        'website/the_biography.xml',
+        'website/Awards.xml',
+        'website/Conferences.xml',
+        'website/business.xml',
+        'website/creation_group.xml',
+        'website/custom-footer-website.xml',
+        'website/Books.xml',
+        'website/Researches.xml',
+    ],
+    'assets': {
+        'web.assets_frontend': [
+            '/gamal_yaqout/static/src/scss/style.scss',
+        ],
+    },
+    'version': '0.0.1',
+    'application': True,
+    'installable': True,
+}

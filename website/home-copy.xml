@@ -1,0 +1,2341 @@
+<?xml version="1.0"?>
+<odoo>
+    <data>
+        <template id="home">
+            <t t-call="website.layout">
+                <div id="wrap">
+                    <head>
+                        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+                        <title>home</title>
+                        <link rel="stylesheet"
+                              href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.4.5/swiper-bundle.min.css"/>
+                        <!-- Google Fonts -->
+                        <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;700&amp;family=Noto+Sans+Arabic:wght@400;800&amp;display=swap"
+                              rel="stylesheet"/>
+
+
+                        <style>
+
+
+                            .img-header-test{
+                            background-image: url('/gamal_yaqout/static/src/images/herosection.png');
+                            width:100%;
+                            background-size:cover;
+                            background-repeat: no-repeat;
+                            background-position: 0px -126px;
+
+                            }
+
+
+                            .content {
+                            position: absolute;
+                            text-align: center;
+                            bottom: 138px;
+                            right: 177px;
+                            index:100;
+                            color: #FFF;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 50px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+
+                            .content1{
+                            position: absolute;
+                            text-align: center;
+                            bottom: 182px;
+                            right: 530px;
+                            index:100;
+                            color: #FFF;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 50px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+                            .content2{
+                            position: absolute;
+                            text-align: center;
+                            bottom: 232px;
+                            left: 428px;
+                            index:100;
+                            color: #FFF;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 50px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+
+                            .content3{
+                            position: absolute;
+                            text-align: center;
+                            bottom: 266px;
+                            left: 112px;
+                            index:100;
+                            color: #FFF;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 50px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+
+
+                            <!--2560 desktop responsive Administrative section-->
+                            @media (max-width: 2560px) {
+                            .content{
+                            position: absolute;
+                            text-align: center;
+                            bottom: 89px;
+                            right: 269px;
+                            index:100;
+                            color: #FFF;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 70px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+
+
+                            .content1{
+                            position: absolute;
+                            text-align: center;
+                            bottom: 160px;
+                            right: 837px;
+                            index:100;
+                            color: #FFF;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 70px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+
+                            .content2{
+                            position: absolute;
+                            text-align: center;
+                            bottom: 232px;
+                            left: 684px;
+                            index:100;
+                            color: #FFF;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 70px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+
+                            .content3{
+                            position: absolute;
+                            text-align: center;
+                            bottom: 275px;
+                            left: 65px;
+                            index:100;
+                            color: #FFF;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 70px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+                            }
+
+
+                            <!--1800 desktop responsive Administrative section-->
+                            @media (max-width: 1920px) {
+                            .content {
+                            positiomnn: absolute;
+                            text-align: center;
+                            bottom: 89px;
+                            right: 190px;
+                            index: 100;
+                            color: #FFF;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 51px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+
+
+                            .content1{
+                            position: absolute;
+                            text-align: center;
+                            bottom: 147px;
+                            right: 636px;
+                            index: 100;
+                            color: #FFF;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 51px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+                            .content2 {
+                            position: absolute;
+                            text-align: center;
+                            bottom: 198px;
+                            index: 100;
+                            color: #FFF;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 51px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            left: 519px;
+                            }
+
+                            .content3 {
+                            position: absolute;
+                            text-align: center;
+                            bottom: 251px;
+                            left: 26px;
+                            index: 100;
+                            color: #FFF;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 51px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+                            }
+
+
+                            <!--1800 desktop responsive Administrative section-->
+                            @media (max-width: 1850px) {
+                            .content {
+                            position: absolute;
+                            text-align: center;
+                            bottom: 138px;
+                            right: 177px;
+                            index:100;
+                            color: #FFF;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 50px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+
+                            .content1{
+                            position: absolute;
+                            text-align: center;
+                            bottom: 182px;
+                            right: 530px;
+                            index:100;
+                            color: #FFF;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 50px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+                            .content2{
+                            position: absolute;
+                            text-align: center;
+                            bottom: 232px;
+                            left: 428px;
+                            index:100;
+                            color: #FFF;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 50px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+
+                            .content3{
+                            position: absolute;
+                            text-align: center;
+                            bottom: 281px;
+                            left: 30px;
+                            index: 100;
+                            color: #FFF;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 50px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+                            }
+
+
+                            <!--1440desktop responsive Administrative section-->
+                            @media (max-width: 1441px) {
+                            .content {
+                            position: absolute;
+                            text-align: center;
+                            bottom: 57px;
+                            right: 115px;
+                            index: 100;
+                            color: #FFF;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 50px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+
+                            .content1{
+                            position: absolute;
+                            text-align: center;
+                            bottom: 99px;
+                            right: 423px;
+                            index:100;
+                            color: #FFF;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 40px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+                            .content2{
+                            position: absolute;
+                            text-align: center;
+                            bottom: 131px;
+                            left: 365px;
+                            index:100;
+                            color: #FFF;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 40px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+
+                            .content3{
+                            position: absolute;
+                            text-align: center;
+                            bottom: 166px;
+                            left: 14px;
+                            index: 100;
+                            color: #FFF;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 40px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+                            }
+
+
+                            <!--1025px desktop responsive Administrative section-->
+                            @media (max-width: 1025px) {
+                            .content{
+                            position: absolute;
+                            text-align: center;
+                            bottom: 172px;
+                            <!--                            right: -760px;-->
+                            color: #FFF;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 30px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+
+
+                            .content1{
+                            position: absolute;
+                            text-align: center;
+                            bottom:229px;
+                            right: 634px;
+                            color: #FFF;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 30px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+
+                            .content2{
+                            position: absolute;
+                            text-align: center;
+                            bottom: 194px;
+                            left: 503px;
+                            index: 100;
+                            color: #FFF;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 30px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+
+                            .content3{
+                            position: absolute;
+                            text-align: center;
+                            bottom: 254px;
+                            left: 5px;
+                            index: 100;
+                            color: #FFF;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 30px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+                            }
+
+
+                            <!--770px desktop responsive Administrative section-->
+                            @media (max-width: 770px) {
+
+                            .img-header-test{
+                            background-image: url('/gamal_yaqout/static/src/images/herosection.png');
+                            width:100%;
+                            background-size:cover;
+                            background-repeat: no-repeat;
+                            height: 56vh !important;
+                            background-position: 0px -98px;
+
+                            }
+
+                            .content{
+                            position: absolute;
+                            text-align: center;
+                            bottom: 250px;
+                            right: 71px;
+                            color: #FFF;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 25px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+
+
+                            .content1{
+                            position: absolute;
+                            text-align: center;
+                            bottom: 297px;
+                            right: 453px;
+                            color: #FFF;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 25px;
+                            width: max-content;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+
+                            .content2{
+                            position: absolute;
+                            text-align: center;
+                            bottom: 275px;
+                            left: 396px;
+                            index: 100;
+                            color: #FFF;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 25px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+
+                            .content3{
+                            position: absolute;
+                            text-align: center;
+                            bottom: 313px;
+                            left: 8px;
+                            index: 100;
+                            color: #FFF;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 25px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+                            }
+
+
+                            <!--426px desktop responsive Administrative section-->
+                            @media (max-width: 426px) {
+
+                            .img-header-test{
+                            background-image: url('/gamal_yaqout/static/src/images/hero-section-mobile.png');
+                            width:100%;
+                            background-size:cover;
+                            background-repeat: no-repeat;
+                            height: 110vh !important;
+                            background-position: 0px -100px;
+
+                            }
+
+                            .content{
+                            position: absolute;
+                            text-align: center;
+                            bottom: 270px;
+                            right: 317px;
+                            color: #9c3d93;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 25px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+
+
+                            .content1{
+                            position: absolute;
+                            text-align: center;
+                            bottom: 250px;
+                            right: 31px;
+                            color: #a14898;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 25px;
+                            width: max-content;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+
+                            .content2{
+                            position: absolute;
+                            text-align: center;
+                            bottom: -27px;
+                            right: 279px;
+                            color: #9d3d94;
+                            width: max-content; ;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 25px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+
+                            .content3{
+                            position: absolute;
+                            text-align: center;
+                            bottom: -75px;
+                            right: -189px;
+                            index: 100;
+                            color: #9d3d94;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 25px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+                            }
+
+
+                            <!--375x desktop responsive Administrative section-->
+                            @media (max-width: 375px) {
+
+                            .img-header-test{
+                            background-image: url('/gamal_yaqout/static/src/images/hero-section-mobile.png');
+                            width:100%;
+                            background-size:cover;
+                            background-repeat: no-repeat;
+                            height: 110vh !important;
+                            background-position: 0px -100px;
+
+                            }
+
+                            .content{
+                            position: absolute;
+                            text-align: center;
+                            bottom: 305px;
+                            right: 279px;
+                            color: #9c3d93;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 20px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+
+
+                            .content1{
+                            position: absolute;
+                            text-align: center;
+                            bottom: 292px;
+                            right: 26px;
+                            color: #a14898;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 20px;
+                            width: max-content;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+
+                            .content2{
+                            position: absolute;
+                            text-align: center;
+                            bottom: 42px;
+                            right: 249px;
+                            color: #9d3d94;
+                            width: max-content;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 20px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+
+                            .content3{
+                            position: absolute;
+                            text-align: center;
+                            bottom: -3px;
+                            right: -171px;
+                            index: 100;
+                            color: #9d3d94;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 20px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+                            }
+
+
+                            <!--320x desktop responsive Administrative section-->
+                            @media (max-width: 320px) {
+
+                            .img-header-test{
+                            background-image: url('/gamal_yaqout/static/src/images/hero-section-mobile.png');
+                            width:100%;
+                            background-size:cover;
+                            background-repeat: no-repeat;
+                            height: 110vh !important;
+                            background-position: 0px -100px;
+
+                            }
+
+                            .content{
+                            position: absolute;
+                            text-align: center;
+                            bottom: 339px;
+                            right: 233px;
+                            color: #9c3d93;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 15px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+
+
+                            .content1{
+                            position: absolute;
+                            text-align: center;
+                            bottom: 324px;
+                            right: 26px;
+                            color: #a14898;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 15px;
+                            width: max-content;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+
+                            .content2{
+                            position: absolute;
+                            text-align: center;
+                            bottom: 99px;
+                            right: 222px;
+                            color: #9d3d94;
+                            width: max-content;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 15px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+
+                            .content3{
+                            position: absolute;
+                            text-align: center;
+                            bottom: 63px;
+                            right: -146px;
+                            index: 100;
+                            color: #9d3d94;
+                            text-shadow: 8px 8px 11px #BE4383;
+                            font-size: 15px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: 100%;
+                            }
+                            }
+
+                            .bio-text{
+                            font-size: 25px;
+                            font-family: El Messiri;
+                            font-weight: 500;
+                            line-height: 40px;
+                            }
+
+                            .theater-section{
+                            background-image: url('/gamal_yaqout/static/src/images/festivals.png');
+                            background-size: cover;
+                            background-position: center;
+                            min-height: 100vh;
+
+                            }
+
+                            .theater-header{
+                            align-self: stretch;
+                            text-align: center;
+                            color: #29C8BD; font-size: 60px;
+                            font-family: El Messiri;
+                            font-weight: 500;
+                            line-height: 55px;
+                            word-wrap: break-word;
+
+                            }
+
+
+                            .Administrative-section{
+                            background-image: url('/gamal_yaqout/static/src/images/Group-4098.png');
+                            background-size: cover;
+                            background-position: center;
+                            min-height: 100vh;
+
+                            }
+
+
+                            .gallery-item {
+                            margin-bottom: 2rem;
+
+                            }
+                            .gallery-image {
+                            justify-content: center;
+                            display: flex ;
+                            align-items: center;
+                            border: 2px solid white;
+                            background:white;
+                            width: 100%;
+                            height: 200px;
+                            object-fit: cover;
+
+                            color:#257484;
+
+                            }
+
+                            .text-gallery{
+                            font-family: El Messiri;
+                            font-weight: 400;
+                            }
+
+                            .header-Administrative{
+
+                            text-align: center;
+                            color: #29C8BD; font-size: 60px;
+                            font-family: El Messiri;
+                            font-weight: 500;
+                            line-height: 55px;
+                            word-wrap: break-word
+
+                            }
+                            .image-description {
+                            text-align: center;
+                            color: black;
+                            font-size: 1.2rem;
+                            font-weight: 400;
+                            line-height: 2rem;
+                            margin-top: 0.9rem;
+                            color:white;
+                            }
+
+
+                            .main-container {
+                            background-image: url('/gamal_yaqout/static/src/images/trips.png');
+                            background-size: cover;
+                            background-position: center;
+                            min-height: 100vh;
+                            }
+
+
+                            .main-title {
+                            "align-self: stretch;
+                            text-align: center;
+                            color: #BE4383;
+                            font-size: 60px;
+                            font-family: El Messiri;
+                            font-weight: 500;
+                            line-height: 55px;
+                            word-wrap: break-word;
+                            text-align: center;
+                            margin: 36px;
+                            }
+
+                            .destination-card {
+                            background:transparent;
+                            border:1px solid #D462BF;
+                            height: 97px;
+                            width: 227px;
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+                            margin-bottom: 1.5rem;
+                            transition: all 0.3s ease;
+                            cursor: pointer;
+                            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+                            position: relative;
+                            overflow: hidden;
+                            }
+
+                            .destination-card:hover {
+                            transform: translateY(-5px);
+                            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+                            }
+
+                            .destination-card h3 {
+                            color: #257484;
+                            font-size: 1.4rem;
+                            font-weight: 600;
+                            margin: 0;
+                            text-align: center;
+                            position: relative;
+                            z-index: 2;
+                            text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+                            }
+
+                            /* Responsive adjustments */
+                            @media (max-width: 768px) {
+                            .main-title {
+                            font-size: 2.5rem;
+                            margin-bottom: 2rem;
+                            }
+
+                            .destination-card {
+                            height: 100px;
+                            }
+
+                            .destination-card h3 {
+                            font-size: 1.2rem;
+                            }
+
+                            .content-wrapper {
+                            padding: 1.5rem 0;
+                            }
+                            }
+
+                            @media (max-width: 576px) {
+                            <!--                            creation group slider -->
+                            .hero-title {
+                            font-size: 2.2rem;
+                            line-height: 2.8rem;
+                            }
+                            .main-title {
+                            font-size: 2rem;
+                            margin-bottom: 1.5rem;
+                            }
+
+                            .destination-card {
+                            height: 90px;
+                            }
+
+                            .destination-card h3 {
+                            font-size: 1.1rem;
+                            }
+                            }
+
+                            .destinations-grid {
+                            display: flex;
+                            flex-wrap: wrap;
+                            justify-content: flex-end;
+                            gap: 1.5rem;
+                            align-items: flex-end;
+                            }
+
+
+                            .about-director-section {
+                            background-image: url('/gamal_yaqout/static/src/images/gamal.png');
+                            background-size: cover;
+                            background-position: center;
+                            min-height: 100vh;
+                            }
+
+                            .about-header{
+                            align-self: stretch;
+                            color: #BE4383;
+                            font-size: 60px;
+                            font-family: El Messiri;
+                            font-weight: 600;
+                            line-height: 55px;
+                            word-wrap: break-word;
+                            text-align: center;
+                            }
+
+                            .img-gamal{
+                            display: none;
+                            }
+                            <!--                            creation group slider-->
+                            .hero-description p{
+                            font-size: 1.5rem;
+                            text-align: center;
+                            margin-bottom: 7rem;
+                            color: #183e45;
+                            font-weight: 700;
+                            text-shadow: -1px 2px 4px #1a414863;
+                            text-align:center;
+                            width: 59%;
+                            margin: auto;
+                            }
+                            <!--mobile responsive Administrative section-->
+                            @media (max-width: 576px) {
+                            .text-gallery{
+                            text-align: center;
+                            }
+                            .header-Administrative{
+                            font-size:45px;
+                            }
+                            }
+
+
+                            <!--mobile responsive Administrative section-->
+                            @media (max-width: 576px) {
+                            .theater-header{
+                            font-size:45px;
+                            }
+                            }
+
+
+                            <!--mobile responsive about director section section-->
+                            @media (max-width: 576px) {
+                            .about-director-section{
+                            background:white
+
+                            }
+                            .about-header{
+                            font-size:45px;
+                            text-align:center;
+                            }
+                            .bio-text{
+                            font-size:20px;
+                            text-align:center;
+                            margin-left:10px !important;
+                            margin-right:10px;
+                            font-family: El Messiri;
+                            font-weight: 400;
+                            margin-bottom: 32px;
+                            }
+
+                            .img-gamal{
+                            width: 100%;
+                            display: inline-block;
+                            margin-bottom: 28px;
+                            }
+                            }
+
+                            <!--tablet responsive about director section section-->
+                            @media (max-width: 780px) {
+                            .about-header{
+                            font-size:45px;
+                            text-align:right;
+                            }
+                            .bio-text{
+                            font-size: 17px;
+                            text-align:right;
+                            margin-left:10px !important;
+                            font-family: El Messiri;
+                            font-weight: 400;
+                            margin-bottom: 32px;
+                            line-height: 1.6;
+                            }
+                            }
+
+
+                            .news-section {
+                            background-image: url('/gamal_yaqout/static/src/images/news.jpg');
+                            background-size: cover;
+                            background-position: center;
+                            min-height: 100vh;
+                            }
+
+                            .news-header{
+                            background: rgba(255, 255, 255, 0.65);
+                            padding:10px;
+                            align-self: stretch;
+                            text-align: center;
+                            color: #052329;
+                            font-size: 60px;
+                            font-family: El Messiri;
+                            font-weight: 500;
+                            word-wrap: break-word;
+                            backdrop-filter: blur(12px);
+                            }
+                            .bg-oo{
+                            background: rgba(255, 255, 255, 0.70);
+                            backdrop-filter: blur(12px);
+                            }
+
+                            .new-title{
+                            font-size: 19px;
+                            color: #2d5760;
+                            text-align: right;
+                            font-weight: 500;
+                            font-family:El Messiri;
+
+                            }
+                            .frame-50{
+                            background:#257484;
+                            display: flex ;
+                            justify-content: center;
+                            text-align: center;
+                            padding:12px;
+                            margin-bottom: 17px;
+                            }
+
+                            <!--mobile responsive Administrative section-->
+                            @media (max-width: 576px) {
+                            .theater-header{
+                            font-size:45px;
+                            }
+                            }
+
+
+                            <!--mobile responsive news section-->
+                            @media (max-width: 576px) {
+                            .new-title{
+                            font-size: 16px;
+                            }
+                            .title-new-edit{
+                            padding-left: 15px;
+                            padding-right: 15px !important;
+                            }
+                            .img-news{
+                            padding-left: 15px;
+                            padding-right: 15px !important;
+                            object-fit: cover;
+                            height: 100%;
+                            }
+
+                            }
+
+
+                            <!--merna  sections-->
+
+
+                            .academicHeader h2{
+                            font-size: 80px;
+                            font-weight: 500;
+                            font-family: 'El Messiri';
+                            color: #29c8bd;
+                            text-align: center;
+                            }
+                            .text{
+                            font-size: 55px;
+                            font-family: 'El Messiri';
+                            color: #212121;
+                            text-align: center;
+                            }
+                            .academicWorksSection{
+                            background-image: url('/gamal_yaqout/static/src/images/academic-works-image.svg');
+                            background-size: 100%;
+                            background-repeat: no-repeat;
+                            }
+                            div:has(>.academicHeader){
+                            width: 700px;
+                            }
+                            .academicContent{
+                            right: 90px;
+                            }
+                            .books, .documents{
+                            right: 50px;
+                            }
+                            .academyCard{
+                            background-color: transparent;
+                            }
+                            .achievementsSection{
+                            background-image: url('/gamal_yaqout/static/src/images/Group-4098.png');
+                            background-size: cover;
+                            background-repeat: no-repeat;
+                            }
+                            .achievementsHeader h2{
+                            font-size: 80px;
+                            font-weight: 500;
+                            font-family: 'El Messiri';
+                            color: #257484;
+                            text-align: center;
+                            text-shadow: 3px 3px 15px rgba(212, 98, 191, 0.73);
+                            }
+                            .achieImage {
+                            z-index: 1;
+                            position: relative;
+                            }
+                            .achieBox{
+                            margin-top: -25px;
+                            padding: 30px 20px 20px;
+                            box-shadow: 3px 3px 10px #d462bf69 inset, -3px -3px 10px #d462bf69 inset;
+                            backdrop-filter: blur(4px);
+                            border-radius: 24px;
+                            background-color: rgba(255, 255, 255, 0.3);
+                            border: 3px solid #fff;
+                            box-sizing: border-box;
+                            position: relative;
+                            z-index: 0;
+                            }
+                            .achieText{
+                            font-size: 40px;
+                            line-height: 100%;
+                            font-family: 'El Messiri';
+                            color: #212121;
+                            text-align: center;
+                            }
+                            .achieReadMore img{
+                            width: 40%;
+                            }
+                            .main-container {
+                            background-image: url('/gamal_yaqout/static/src/images/trips.png');
+                            background-size: cover;
+                            background-position: center;
+                            min-height: 100vh;
+                            }
+
+
+                            .main-title {
+                            "align-self: stretch;
+                            text-align: center;
+                            color: #BE4383;
+                            font-size: 60px;
+                            font-family: El Messiri;
+                            font-weight: 500;
+                            line-height: 55px;
+                            word-wrap: break-word;
+                            text-align: center;
+                            margin: 36px;
+                            }
+
+                            .destination-card {
+                            background:transparent;
+                            border:1px solid #D462BF;
+                            height: 97px;
+                            <!--                            width: 227px;-->
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+                            margin-bottom: 1.5rem;
+                            transition: all 0.3s ease;
+                            cursor: pointer;
+                            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+                            position: relative;
+                            overflow: hidden;
+                            }
+
+                            .destination-card:hover {
+                            transform: translateY(-5px);
+                            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+                            }
+
+                            .destination-card h3 {
+                            color: #257484;
+                            font-size: 1.4rem;
+                            font-weight: 600;
+                            margin: 0;
+                            text-align: center;
+                            position: relative;
+                            z-index: 2;
+                            text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+                            }
+                            <!--                            slider one -->
+
+                            .hero-title {
+                            font-size:4rem;
+                            font-weight: 500;
+                            font-family: "El Messiri";
+                            line-height: 4.1875rem;
+                            text-shadow: 3px 3px 3px rgba(137, 158, 169, 0.25);
+                            margin-bottom: 2rem;
+                            }
+                            /* Responsive adjustments */
+                            @media (max-width: 768px) {
+                            .main-title {
+                            font-size: 2.5rem;
+                            margin-bottom: 2rem;
+                            }
+
+                            .destination-card {
+                            height: 100px;
+                            }
+
+                            .destination-card h3 {
+                            font-size: 1.2rem;
+                            }
+
+                            .content-wrapper {
+                            padding: 1.5rem 0;
+                            }
+                            }
+
+                            @media (max-width: 576px) {
+                            <!--                        slider one -->
+                            .gallery-title{
+                            font-size: 2rem;
+                            }
+                            .main-title {
+                            font-size: 2rem;
+                            margin-bottom: 1.5rem;
+                            }
+
+                            .destination-card {
+                            height: 90px;
+                            }
+
+                            .destination-card h3 {
+                            font-size: 1.1rem;
+                            }
+                            }
+
+                            .destinations-grid {
+                            display: flex;
+                            flex-wrap: wrap;
+                            justify-content: flex-end;
+                            gap: 1.5rem;
+                            align-items: flex-end;
+                            }
+                            @media (max-width: 1200px) {
+                            .hero-title {
+                            font-size: 4.5rem;
+                            }
+                            .hero-description p{
+                            font-size: 1.5rem;
+                            text-align: center;
+                            margin-bottom: 7rem;
+                            color: #183e45;
+                            font-weight: 700;
+                            text-shadow: -1px 2px 4px #1a414863;
+                            }
+                            }
+                            @media only screen and (max-width: 1023px){
+                            .academyCard{
+                            background-color: rgb(243, 242, 242);
+                            }
+                            .academicHeader h2, .achievementsHeader h2{
+                            font-size: 40px;
+                            }
+
+                            .text{
+                            font-size: 32px;
+                            }
+                            .academicContent{
+                            right: 0px;
+                            }
+                            .books, .documents{
+                            right: 0px;
+                            }
+                            }
+                            @media only screen and (max-width: 767px){
+
+                            .hero-title {
+                            font-size: 3rem;
+                            line-height: 3.5rem;
+                            margin-bottom: 1.5rem;
+                            }
+
+                            .academicWorksSection{
+                            background-image: url('/gamal_yaqout/static/src/images/academy-mobile.svg');
+                            background-size: 100%;
+                            background-repeat: no-repeat;
+                            }
+                            div:has(>.academicHeader){
+                            width: auto;
+                            }
+                            .academicContent{
+                            right: 0px;
+                            }
+                            .books, .documents{
+                            right: 0px;
+                            }
+                            .academyCard{
+                            background-color: rgb(243, 242, 242);
+                            }
+                            .achieText {
+                            font-size: 32px;
+                            }
+                            }
+
+                            /* Gallery Section */
+                            .gallery-section {
+                            position: relative;
+                            background: url('https://placehold.co/1920x1737') center/cover;
+                            padding: 4rem 0;
+                            min-height: 800px;
+                            }
+
+                            .gallery-title {
+                            text-align: center;
+                            color: #BE4383;
+                            font-size: 53px;
+                            font-family: 'El Messiri', serif;
+                            font-weight: 400;
+                            padding: 60px 0 40px 0;
+                            }
+
+                            .gallery-grid {
+                            display: grid;
+                            grid-gap: 1rem;
+                            height: 600px;
+                            }
+
+                            /* Desktop Gallery Layout */
+                            .gallery-grid-desktop {
+                            grid-template-columns: repeat(4, 1fr);
+                            grid-template-rows: repeat(2, 1fr);
+                            }
+
+                            .gallery-item {
+                            border-radius: 8px;
+                            overflow: hidden;
+                            }
+
+                            .gallery-image {
+                            width: 100%;
+                            height: 100%;
+                            object-fit: cover;
+                            }
+
+                            /* Grid positioning for desktop */
+                            .gallery-item-1 { grid-column: 1; grid-row: 1 / 3; }
+                            .gallery-item-2 { grid-column: 2; grid-row: 1; }
+                            .gallery-item-3 { grid-column: 4; grid-row: 1 / 2; }
+                            .gallery-item-4 { grid-column: 1; grid-row: 3 / 2; }
+                            .gallery-item-5 { grid-column: 3; grid-row: 1 / 3; }
+                            .gallery-item-6 { grid-column: 2 / 3; grid-row: 2; }
+                            .gallery-item-7 { grid-column: 4; grid-row: 2; }
+
+
+                            <!--        slider one -->
+                            h1.works-slider {
+                            text-align: center;
+                            color: white;
+                            margin-bottom: 0px;
+                            font-size: 3em;
+                            font-weight: 700;
+                            letter-spacing: 2px;
+                            }
+
+                            .swiper {
+                            width: 100%;
+                            padding: 60px 80px 80px;
+                            position: relative;
+                            }
+
+                            .swiper-slide {
+                            display: flex;
+                            flex-direction: column;
+                            align-items: center;
+                            justify-content: center;
+                            text-align: center;
+                            opacity: 0.6;
+                            transition: opacity 0.3s ease;
+                            }
+
+                            .swiper-slide-active {
+                            opacity: 1;
+                            }
+
+                            .slide-icon {
+                            width: 150px;
+                            height: 150px;
+                            margin-bottom: 30px;
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+                            }
+
+                            .slide-icon svg {
+                            width: 100%;
+                            height: 100%;
+                            stroke: rgba(255, 255, 255, 0.8);
+                            stroke-width: 1.5;
+                            fill: none;
+                            }
+
+                            .slide-title {
+                            font-size: 1.8em;
+                            font-weight: 500;
+                            color: rgba(255, 255, 255, 0.9);
+                            margin-top: 10px;
+                            }
+
+                            .swiper-button-next,
+                            .swiper-button-prev {
+                            color: white;
+                            width: 60px;
+                            height: 60px;
+                            background: transparent;
+                            }
+
+                            .swiper-button-next::after,
+                            .swiper-button-prev::after {
+                            font-size: 40px;
+                            font-weight: 300;
+                            }
+
+                            .swiper-button-next:hover,
+                            .swiper-button-prev:hover {
+                            opacity: 0.7;
+                            }
+
+                            .swiper-pagination {
+                            bottom: 20px !important;
+                            }
+
+                            .swiper-pagination-bullet {
+                            background: rgba(255, 255, 255, 0.5);
+                            opacity: 1;
+                            width: 14px;
+                            height: 14px;
+                            margin: 0 8px !important;
+                            }
+
+                            .swiper-pagination-bullet-active {
+                            background: #ff69b4;
+                            }
+
+                            @media (max-width: 1024px) {
+                            h1.works-slider {
+                            font-size: 2.5em;
+                            margin-bottom: 60px;
+                            }
+
+                            .swiper {
+                            padding: 40px 60px 60px;
+                            }
+
+                            .slide-icon {
+                            width: 120px;
+                            height: 120px;
+                            }
+
+                            .slide-title {
+                            font-size: 1.5em;
+                            }
+                            }
+
+                            @media (max-width: 768px) {
+                            h1.works-slider {
+                            font-size: 2em;
+                            margin-bottom: -39px;
+                            }
+
+                            .swiper {
+                            padding: 30px 50px 50px;
+                            }
+
+                            .slide-icon {
+                            width: 100px;
+                            height: 100px;
+                            }
+
+                            .slide-title {
+                            font-size: 1.3em;
+                            }
+
+                            .swiper-button-next,
+                            .swiper-button-prev {
+                            width: 50px;
+                            height: 50px;
+                            }
+
+                            .swiper-button-next::after,
+                            .swiper-button-prev::after {
+                            font-size: 30px;
+                            }
+                            }
+
+
+                                             /* Gallery Section */
+                            .gallery-section {
+                            position: relative;
+                            background: url('https://placehold.co/1920x1737') center/cover;
+                            padding: 4rem 0;
+                            min-height: 800px;
+                            }
+
+                            .gallery-title {
+                            text-align: center;
+                            color: #BE4383;
+                            font-size: 53px;
+                            font-family: 'El Messiri', serif;
+                            font-weight: 400;
+                            padding: 60px 0 40px 0;
+                            }
+
+                            .gallery-grid {
+                            display: grid;
+                            grid-gap: 1rem;
+                            height: 600px;
+                            }
+
+                            /* Desktop Gallery Layout */
+                            .gallery-grid-desktop {
+                            grid-template-columns: repeat(4, 1fr);
+                            grid-template-rows: repeat(2, 1fr);
+                            }
+
+                            .gallery-item {
+                            border-radius: 8px;
+                            overflow: hidden;
+                            }
+
+                            .gallery-image {
+                            width: 100%;
+                            height: 100%;
+                            object-fit: cover;
+                            }
+
+                            /* Grid positioning for desktop */
+                            .gallery-item-1 { grid-column: 1; grid-row: 1 / 3; }
+                            .gallery-item-2 { grid-column: 2; grid-row: 1; }
+                            .gallery-item-3 { grid-column: 4; grid-row: 1 / 2; }
+                            .gallery-item-4 { grid-column: 1; grid-row: 3 / 2; }
+                            .gallery-item-5 { grid-column: 3; grid-row: 1 / 3; }
+                            .gallery-item-6 { grid-column: 2 / 3; grid-row: 2; }
+                            .gallery-item-7 { grid-column: 4; grid-row: 2; }
+
+
+
+
+
+                            @media (max-width: 768px) {
+
+
+                            /* Mobile Gallery - Simple Grid */
+                            .gallery-grid-desktop {
+                            display: none;
+                            }
+
+                            .gallery-grid-mobile {
+                            display: grid;
+                            grid-template-columns: 1fr 1fr;
+                            grid-gap: 0.5rem;
+                            height: auto;
+                            }
+
+                            .gallery-grid-mobile .gallery-item {
+                            height: 200px;
+                            grid-column: span 1;
+                            grid-row: span 1;
+                            }
+
+                            .gallery-grid-mobile .gallery-item-2,
+                            .gallery-grid-mobile .gallery-item-3 {
+                            grid-column: span 2;
+                            height: 199px;
+                            }
+                            .gallery-item-2 {
+                            grid-column: 2 !important;
+                            grid-row: 1 !important;
+                            }
+                            }
+
+                            @media (max-width: 576px) {
+                            .hero-title {
+                            font-size: 2rem;
+                            line-height: 2.5rem;
+                            }
+                            .gallery-item-1 {
+                            grid-column: 1 !important;
+                            grid-row: 2 !important;
+                            }
+                            .gallery-item-2 {
+                            grid-column: 1 !important;
+                            grid-row: 1 !important;
+                            }
+                            .hero-title-container {
+                            padding: 1rem 1.5rem;
+                            }
+
+                            .section-title, .gallery-title {
+                            font-size: 2rem;
+                            }
+
+                            .about-text {
+                            font-size: 1rem;
+                            line-height: 1.5rem;
+                            }
+
+                            /* Single column gallery for very small screens */
+                            .gallery-grid-mobile {
+                            grid-template-columns: 1fr;
+                            }
+
+                            .gallery-grid-mobile .gallery-item,
+                            .gallery-grid-mobile .gallery-item-2,
+                            .gallery-grid-mobile .gallery-item-3 {
+                            grid-column: span 1;
+                            height: 200px;
+                            }
+
+                            }
+
+                            /* Hidden on mobile */
+                            .gallery-grid-desktop {
+                            display: grid;
+                            }
+
+                            .gallery-grid-mobile {
+                            display: none;
+                            }
+
+                            @media (max-width: 768px) {
+                            .gallery-grid-desktop {
+                            display: none;
+                            }
+
+                            .gallery-grid-mobile {
+                            display: grid;
+                            }
+                            }
+
+                        </style>
+                    </head>
+                    <body>
+                        <div class="container-fluid img-header-test vh-100 d-flex">
+                            <div class="row">
+                                <div class="col-md-3">
+                                    <div class="content">15+<br/>كتاب
+                                    </div>
+                                </div>
+                                <div class="col-md-3">
+                                    <div class="content1">70+<br/>عمل إخراجى
+                                    </div>
+                                </div>
+                                <div class="col-md-3">
+                                    <div class="content2">50+<br/>مهرجان دولى
+                                    </div>
+                                </div>
+                                <div class="col-md-3">
+                                    <div class="content3">20+<br/>تأليف مسرحي
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                        <section class="about-director-section container-fluid">
+                            <div class="row">
+                                <div class="col-md-6"></div>
+                                <div class="text-content col-md-5 mt-5 col-sm-12 ">
+                                    <h2 class=" about-header mt-5">عن المخرج
+                                    </h2>
+                                    <div class="bio-text me-5 mt-5">
+                                        رئيس قسم الإخراج والوسائط المتعددة – المعهد العالى لفنون الطفل – أكاديمية الفنون
+                                        – القاهر ة
+                                        أستاذ التمثيل والإخراج والإنتاج المسر ح المساعد - قسم المسرح - كلية الآداب -
+                                        جامعة الإسكندرية - منتدبًا للتدريس بالمعهد العالى للفنون المسرحية – فرع
+                                        الإسكندرية، والمعهد العالى للفنون الشعبية – أكاديمية الفنون، وقسم الدراما والنقد
+                                        بكلية الآداب – جامعة عين شمس، وكلية السينما والفنون الأدائية بجامعة بدر
+                                    </div>
+                                    <div class="img-gamal col-sm-12">
+                                        <img class="w-100" src="/gamal_yaqout/static/src/images/about-gamal.jpg"
+                                             alt="/"/>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        <!--Start Academic Works-->
+                        <section class="academicWorksSection">
+
+                            <div class="py-5 p-md-5 mx-5 ">
+                                <div class="academicHeader">
+                                    <h2>
+                                        الأعمال الأكاديمية
+                                    </h2>
+                                </div>
+                                <div class="academicContent position-relative mt-3">
+                                    <div class="row  books academyCard   p-2 rounded-3 align-items-center mb-4 mb-lg-5 justify-content-center position-relative">
+                                        <div class="readmore col-3 me-md-5">
+                                            <a>
+                                                <img class="w-100"
+                                                     src="/gamal_yaqout/static/src/images/Group-4072.png"/>
+                                            </a>
+                                        </div>
+                                        <div class="icon col-3 col-sm-2">
+                                            <img class="w-100"
+                                                 src="/gamal_yaqout/static/src/images/Group-4095.png"/>
+                                        </div>
+                                        <div class="text col-6">
+                                            <p class="mb-0">كتب</p>
+                                        </div>
+                                    </div>
+                                    <div class="row  research academyCard   p-2 rounded-3 align-items-center mb-4 mb-lg-5 justify-content-center">
+                                        <div class="readmore col-3 me-md-5">
+                                            <a>
+                                                <img class="w-100"
+                                                     src="/gamal_yaqout/static/src/images/Group-4072.png"/>
+                                            </a>
+                                        </div>
+                                        <div class="icon col-3 col-sm-2">
+                                            <img class="w-100"
+                                                 src="/gamal_yaqout/static/src/images/Group-4107.png"/>
+                                        </div>
+                                        <div class="text col-6">
+                                            <p class="mb-0">أبحاث</p>
+                                        </div>
+                                    </div>
+                                    <div class="row  conference academyCard   p-2 rounded-3 align-items-center mb-4 mb-lg-5 justify-content-center">
+                                        <div class="readmore col-3 me-md-5">
+                                            <a>
+                                                <img class="w-100"
+                                                     src="/gamal_yaqout/static/src/images/Group-4072.png"/>
+                                            </a>
+                                        </div>
+                                        <div class="icon col-3 col-sm-2">
+                                            <img class="w-100"
+                                                 src="/gamal_yaqout/static/src/images/Group-4105.png"/>
+                                        </div>
+                                        <div class="text col-6">
+                                            <p class="mb-0">مؤتمرات</p>
+                                        </div>
+                                    </div>
+                                    <div class="row  documents academyCard   p-2 rounded-3 align-items-center justify-content-center position-relative">
+                                        <div class="readmore col-3 me-md-5">
+                                            <a>
+                                                <img class="w-100"
+                                                     src="/gamal_yaqout/static/src/images/Group-4072.png"/>
+                                            </a>
+                                        </div>
+                                        <div class="icon col-3 col-sm-2">
+                                            <img class="w-100"
+                                                 src="/gamal_yaqout/static/src/images/Group-4106.png"/>
+                                        </div>
+                                        <div class="text col-6">
+                                            <p class="mb-0">مقالات</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        <!--End Academic Works-->
+                        <!--Administrative Works -->
+                        <section class="Administrative-section">
+                            <div class="container">
+                                <div class="row  ">
+                                    <div class="col-md-12 mt-5 ">
+                                        <div class="header-Administrative">الأعمال الإدارية
+                                        </div>
+
+
+                                        <div class="row">
+                                            <div class="col-lg-12 col-md-12 col-sm-12 mt-5">
+                                                <div class="gallery-item mt-5">
+                                                    <div class="gallery-image " style="  flex-direction: column;
+">
+                                                        <h3 class="text-gallery">رئيساً لمهرجان القاهرة الدولى للمسرح
+                                                        </h3>
+                                                        <div class="mt-3">
+                                                            <a href="">
+                                                                <img src="/gamal_yaqout/static/src/images/Group-4072.png"
+                                                                     alt=""/>
+                                                            </a>
+                                                        </div>
+
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-lg-12 col-md-12 col-sm-12">
+                                                <div class="gallery-item">
+                                                    <div class="gallery-image mt-5" style="    flex-direction: column;">
+                                                        <h3 class="text-gallery">مديراً لقصر التذوق الفنى</h3>
+                                                        <a class="d-flex justify-content-center mt-3" href="">
+                                                            <img src="/gamal_yaqout/static/src/images/Group-4072.png"
+                                                                 alt=""/>
+                                                        </a>
+                                                    </div>
+
+                                                </div>
+                                            </div>
+
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        <!--theater festivals -->
+                        <section class="theater-section">
+
+                            <div class="container">
+
+                                <div class="row  ">
+                                    <div class="col-md-12 mt-5">
+                                        <div class="theater-header">المهرجانات المسرحية
+                                        </div>
+                                        <div class="col-10 mx-auto ">
+                                            <div class="theater-description text-white text-center mt-4 mb-5"
+                                                 style="font-family:'El Messiri'; ">
+                                                ه فرقة مسرحية مستقلة أسسها ف 2004 تقديم منتجات فنية عالية الجودة من أجل
+                                                إمتاع الجمهور، كما تتمركز المقام الأول حول سد الفجوة ب ي الفنون عالية
+                                                المستوى والفنون الدارجةؤيتها ف من أف
+                                                <br/>
+                                                راد المجتمع وذلك تضمن الجودة والمتعة. إن الهدف الرئيس للمؤسسة هو الفنون
+                                                الآدائية بما فيها الم بتقديم النوع ي وبالآلية ال ر اختيار وتدريب العناصر
+                                                الب ر سرية، وتطبيق ت
+                                                ه فرقة مسرحية مستقلة أسسها ف 2004 تقديم منتجات فنية عالية الجودة من أجل
+                                                إمتاع الجمهور، كما تتمركز المقام الأول حول سد الفجوة ب ي الفنون عالية
+                                                المستوى والفنون الدارجةؤيتها ف من أف
+                                            </div>
+
+                                        </div>
+
+
+                                        <div class="row">
+
+                                            <div class="col-lg-3 col-md-6 col-sm-12">
+                                                <div class="gallery-item">
+                                                    <div class="gallery-image">
+                                                        <h3 class="text-gallery">تأسيس مهرجانات</h3>
+                                                    </div>
+
+                                                    <div class="image-description">مهرجان الإسكندرية مسرح بلا
+                                                    </div>
+                                                    <a class="d-flex justify-content-center mt-3" href="">
+                                                        <img src="/gamal_yaqout/static/src/images/Group-4098-1.png"
+                                                             alt=""/>
+                                                    </a>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-6 col-sm-12">
+                                                <div class="gallery-item">
+                                                    <div class="gallery-image">
+                                                        <h3 class="text-gallery">تأسيس مهرجانات</h3>
+                                                    </div>
+                                                    <div class="image-description">المهرجان الدولى للمسرح
+                                                    </div>
+                                                    <a class="d-flex justify-content-center mt-3" href="">
+                                                        <img src="/gamal_yaqout/static/src/images/Group-4098-1.png"
+                                                             alt=""/>
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="col-lg-3 col-md-6 col-sm-12">
+                                                <div class="gallery-item">
+                                                    <div class="gallery-image">
+                                                        <h3 class="text-gallery">ادارة المهرجانات</h3>
+                                                    </div>
+                                                    <div class="image-description">وصف الصورة
+                                                    </div>
+                                                    <a class="d-flex justify-content-center mt-3" href="">
+                                                        <img src="/gamal_yaqout/static/src/images/Group-4098-1.png"
+                                                             alt=""/>
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="col-lg-3 col-md-6 col-sm-12">
+                                                <div class="gallery-item">
+                                                    <div class="gallery-image">
+                                                        <h3 class="text-gallery">حضور و مشاركة</h3>
+                                                    </div>
+                                                    <div class="image-description">وصف الصورةمهرجان 30
+                                                    </div>
+                                                    <a class="d-flex justify-content-center mt-3" href="">
+                                                        <img src="/gamal_yaqout/static/src/images/Group-4098-1.png"
+                                                             alt=""/>
+                                                    </a>
+                                                </div>
+                                            </div>
+
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        <!--Start Achievements-->
+                        <section class="achievementsSection p-5">
+                            <div>
+                                <div class="achievementsHeader mb-5">
+                                    <h2>
+                                        الإنجازات
+                                    </h2>
+                                </div>
+                                <div class="achievementsContent mt-4">
+                                    <div class="d-flex  justify-content-center gap-5 flex-wrap">
+                                        <div>
+                                            <div class="achieImage w-75 mx-auto">
+                                                <img src="/gamal_yaqout/static/src/images/takermat.png"
+                                                     class="w-100"/>
+                                            </div>
+                                            <div class="achieBox text-center">
+                                                <div class="achieText mb-3">
+                                                    تكريمات
+                                                </div>
+                                                <div class="achieReadMore">
+                                                    <img src="/gamal_yaqout/static/src/images/Group-4072.png"/>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div>
+                                            <div class="achieImage w-75 mx-auto">
+                                                <img src="/gamal_yaqout/static/src/images/prizes.png"
+                                                     class="w-100"/>
+
+                                            </div>
+                                            <div class="achieBox text-center">
+                                                <div class="achieText mb-3">
+                                                    جوائز
+                                                </div>
+                                                <div class="achieReadMore">
+                                                    <img src="/gamal_yaqout/static/src/images/Group-4072.png"/>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        <!--End Achievements-->
+                        <!--start trip section-->
+                        <section class="main-container">
+                            <div class="container-fluid px-3 px-md-5">
+                                <div class="row">
+                                    <div class="col-md-4"></div>
+                                    <div class="col-md-8">
+                                        <h1 class="main-title">رحلات</h1>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-4 col-xl-5">
+                                    </div>
+                                    <div class="col-md-8 col-xl-7">
+                                        <!--                                        <div class="destinations-grid">-->
+                                        <div class="row">
+                                            <div class="col-6 col-md-4 col-lg-3">
+                                                <div class="destination-card">
+                                                    <h3>الشرقية</h3>
+                                                </div>
+                                            </div>
+                                            <div class="col-6 col-md-4 col-lg-3">
+                                                <div class="destination-card">
+                                                    <h3>الشرقية</h3>
+                                                </div>
+                                            </div>
+                                            <div class="col-6 col-md-4 col-lg-3">
+                                                <div class="destination-card">
+                                                    <h3>الشرقية</h3>
+                                                </div>
+                                            </div>
+                                            <div class="col-6 col-md-4 col-lg-3">
+                                                <div class="destination-card">
+                                                    <h3>الشرقية</h3>
+                                                </div>
+                                            </div>
+                                            <div class="col-6 col-md-4 col-lg-3">
+                                                <div class="destination-card">
+                                                    <h3>الشرقية</h3>
+                                                </div>
+                                            </div>
+                                            <div class="col-6 col-md-4 col-lg-3">
+                                                <div class="destination-card">
+                                                    <h3>الشرقية</h3>
+                                                </div>
+                                            </div>
+                                            <div class="col-6 col-md-4 col-lg-3">
+                                                <div class="destination-card">
+                                                    <h3>الشرقية</h3>
+                                                </div>
+                                            </div>
+                                            <div class="col-6 col-md-4 col-lg-3">
+                                                <div class="destination-card">
+                                                    <h3>الشرقية</h3>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <!--                                        </div>-->
+                                    </div>
+                                </div>
+
+
+                            </div>
+                        </section>
+                        <!--end trip section-->
+
+
+
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-12 achievementsHeader  text-center mb-4 mt-3">
+                                    <h2>معرض الصور</h2>
+
+                                </div>
+                            </div>
+
+
+
+
+                        <!-- Desktop Gallery Layout -->
+                        <div class="gallery-grid gallery-grid-desktop">
+                            <div class="gallery-item gallery-item-1">
+                                <img src="/gamal_yaqout/static/src/images/gallerry-1.jpeg" alt="صورة المعرض"
+                                     class="gallery-image"/>
+                            </div>
+                            <div class="gallery-item gallery-item-2">
+                                <img src="/gamal_yaqout/static/src/images/galleryy2.jpg" alt="صورة المعرض"
+                                     class="gallery-image"/>
+                            </div>
+                            <div class="gallery-item gallery-item-3">
+                                <img src="/gamal_yaqout/static/src/images/galery3.jpeg" alt="صورة المعرض"
+                                     class="gallery-image"/>
+                            </div>
+                            <div class="gallery-item gallery-item-4">
+                                <img src="/gamal_yaqout/static/src/images/gallery4.jpeg" alt="صورة المعرض"
+                                     class="gallery-image"/>
+                            </div>
+                            <div class="gallery-item gallery-item-5">
+                                <img src="/gamal_yaqout/static/src/images/gallery5.jpg" alt="صورة المعرض"
+                                     class="gallery-image"/>
+                            </div>
+                            <div class="gallery-item gallery-item-6">
+                                <img src="/gamal_yaqout/static/src/images/gallery6.jpg" alt="صورة المعرض"
+                                     class="gallery-image"/>
+                            </div>
+                            <div class="gallery-item gallery-item-7">
+                                <img src="/gamal_yaqout/static/src/images/gallery7.jpg" alt="صورة المعرض"
+                                     class="gallery-image"/>
+                            </div>
+                        </div>
+
+                        <!-- Mobile Gallery Layout -->
+                        <div class="gallery-grid gallery-grid-mobile">
+                            <div class="gallery-item gallery-item-1">
+                                <img src="/gamal_yaqout/static/src/images/gallerry-1.jpeg" alt="صورة المعرض"
+                                     class="gallery-image"/>
+                            </div>
+                            <div class="gallery-item gallery-item-2">
+                                <img src="/gamal_yaqout/static/src/images/galleryy2.jpg" alt="صورة المعرض"
+                                     class="gallery-image"/>
+                            </div>
+                            <div class="gallery-item gallery-item-3">
+                                <img src="/gamal_yaqout/static/src/images/galery3.jpeg" alt="صورة المعرض"
+                                     class="gallery-image"/>
+                            </div>
+                            <div class="gallery-item gallery-item-4">
+                                <img src="/gamal_yaqout/static/src/images/gallery4.jpeg" alt="صورة المعرض"
+                                     class="gallery-image"/>
+                            </div>
+                            <div class="gallery-item gallery-item-5">
+                                <img src="/gamal_yaqout/static/src/images/gallery5.jpg" alt="صورة المعرض"
+                                     class="gallery-image"/>
+                            </div>
+                            <div class="gallery-item gallery-item-6">
+                                <img src="/gamal_yaqout/static/src/images/gallery6.jpg" alt="صورة المعرض"
+                                     class="gallery-image"/>
+                            </div>
+                            <div class="gallery-item gallery-item-7">
+                                <img src="/gamal_yaqout/static/src/images/gallery7.jpg" alt="صورة المعرض"
+                                     class="gallery-image"/>
+                            </div>
+                        </div>
+     </div>
+                        <!-- Mobile Gallery Layout -->
+                        <!--                        <div class="gallery-grid gallery-grid-mobile">-->
+                        <!--                            <div class="gallery-item gallery-item-1">-->
+                        <!--                                <img src="/gamal_yaqout/static/src/images/gallerry-1.jpeg" alt="صورة المعرض"-->
+                        <!--                                     class="gallery-image"/>-->
+                        <!--                            </div>-->
+                        <!--                            <div class="gallery-item gallery-item-2">-->
+                        <!--                                <img src="/gamal_yaqout/static/src/images/galleryy2.jpg" alt="صورة المعرض"-->
+                        <!--                                     class="gallery-image"/>-->
+                        <!--                            </div>-->
+                        <!--                            <div class="gallery-item gallery-item-3">-->
+                        <!--                                <img src="/gamal_yaqout/static/src/images/galery3.jpeg" alt="صورة المعرض"-->
+                        <!--                                     class="gallery-image"/>-->
+                        <!--                            </div>-->
+                        <!--                            <div class="gallery-item gallery-item-4">-->
+                        <!--                                <img src="/gamal_yaqout/static/src/images/gallery4.jpeg" alt="صورة المعرض"-->
+                        <!--                                     class="gallery-image"/>-->
+                        <!--                            </div>-->
+                        <!--                            <div class="gallery-item gallery-item-5">-->
+                        <!--                                <img src="/gamal_yaqout/static/src/images/gallery5.jpg" alt="صورة المعرض"-->
+                        <!--                                     class="gallery-image"/>-->
+                        <!--                            </div>-->
+                        <!--                            <div class="gallery-item gallery-item-6">-->
+                        <!--                                <img src="/gamal_yaqout/static/src/images/gallery6.jpg" alt="صورة المعرض"-->
+                        <!--                                     class="gallery-image"/>-->
+                        <!--                            </div>-->
+                        <!--                            <div class="gallery-item gallery-item-7">-->
+                        <!--                                <img src="/gamal_yaqout/static/src/images/gallery7.jpg" alt="صورة المعرض"-->
+                        <!--                                     class="gallery-image"/>-->
+                        <!--                            </div>-->
+                        <!--                        </div>-->
+                        <!--works section-->
+                        <section style="  background: linear-gradient(135deg, #1a5f7a 0%, #2d8ca8 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;">
+                            <div class="container d-flex flex-column justify-content-center align-items-center;" style="
+    font-family: 'El Messiri' !important;">
+                                <h1 class="works-slider" style=" font-family: 'El Messiri' !important;">الأعمال
+                                    الإبداعية
+                                </h1>
+
+                                <div class="swiper mySwiper" style="height:70vh">
+                                    <div class="swiper-wrapper">
+                                        <div class="swiper-slide">
+                                            <div class="slide-icon">
+                                                <svg viewBox="0 0 200 200">
+                                                    <rect x="40" y="80" width="30" height="80" rx="3"/>
+                                                    <rect x="50" y="50" width="100" height="120" rx="5"/>
+                                                    <line x1="70" y1="70" x2="130" y2="70"/>
+                                                    <line x1="70" y1="90" x2="130" y2="90"/>
+                                                    <line x1="70" y1="110" x2="130" y2="110"/>
+                                                    <circle cx="40" cy="110" r="8"/>
+                                                </svg>
+                                            </div>
+                                            <div class="slide-title">المقالات والتقارير</div>
+                                        </div>
+
+                                        <div class="swiper-slide">
+                                            <div class="slide-icon">
+                                                <svg viewBox="0 0 200 200">
+                                                    <path d="M50,120 Q50,80 80,70 L120,50 Q140,45 150,65 L160,100 Q165,120 145,130 L110,145 Q80,155 60,135 Z"/>
+                                                    <path d="M80,100 Q90,90 100,95 L110,105 Q115,110 110,115 L100,120 Q90,125 85,115 Z"/>
+                                                    <line x1="130" y1="80" x2="140" y2="90"/>
+                                                    <line x1="125" y1="95" x2="135" y2="105"/>
+                                                </svg>
+                                            </div>
+                                            <div class="slide-title">التأليف المسرحي</div>
+                                        </div>
+
+                                        <div class="swiper-slide">
+                                            <div class="slide-icon">
+                                                <svg viewBox="0 0 200 200">
+                                                    <rect x="50" y="80" width="100" height="70" rx="5"/>
+                                                    <path d="M60,80 L80,50 L120,50 L140,80"/>
+                                                    <rect x="70" y="95" width="60" height="40" rx="2"/>
+                                                    <line x1="85" y1="105" x2="115" y2="105"/>
+                                                    <line x1="85" y1="115" x2="115" y2="115"/>
+                                                    <line x1="85" y1="125" x2="115" y2="125"/>
+                                                </svg>
+                                            </div>
+                                            <div class="slide-title">الأعمال الإخراجية</div>
+                                        </div>
+
+                                        <div class="swiper-slide">
+                                            <div class="slide-icon">
+                                                <svg viewBox="0 0 200 200">
+                                                    <rect x="60" y="70" width="80" height="60" rx="5"/>
+                                                    <circle cx="85" cy="95" r="10"/>
+                                                    <circle cx="115" cy="95" r="10"/>
+                                                    <path d="M75,115 Q100,125 125,115" stroke-width="2"/>
+                                                    <path d="M140,85 Q145,80 150,85 L155,95 Q157,100 152,102 L145,105 Q140,107 138,100 Z"/>
+                                                    <path d="M60,85 Q55,80 50,85 L45,95 Q43,100 48,102 L55,105 Q60,107 62,100 Z"/>
+                                                </svg>
+                                            </div>
+                                            <div class="slide-title">دراماتورجيا النص</div>
+                                        </div>
+
+                                        <div class="swiper-slide">
+                                            <div class="slide-icon">
+                                                <svg viewBox="0 0 200 200">
+                                                    <path d="M100,50 Q120,70 120,90 Q120,110 105,120 Q90,130 80,115 Q70,100 75,85 Q80,70 95,60 Z"/>
+                                                    <path d="M120,90 Q140,90 150,105 Q160,120 150,135 Q140,150 120,145 Q105,140 100,125"/>
+                                                    <circle cx="95" cy="85" r="5"/>
+                                                    <circle cx="110" cy="95" r="5"/>
+                                                    <path d="M85,105 Q95,110 105,105"/>
+                                                </svg>
+                                            </div>
+                                            <div class="slide-title">الأعمال المسرحية</div>
+                                        </div>
+                                    </div>
+
+                                    <div class="swiper-button-next"></div>
+                                    <div class="swiper-button-prev"></div>
+                                    <div class="swiper-pagination"></div>
+                                </div>
+                            </div>
+                        </section>
+                        <!--                        &lt;!&ndash;                        slider creation group&ndash;&gt;-->
+                        <!--                        <div class="container">-->
+                        <!--                            <h1 class="creation-group">Creation Group</h1>-->
+
+                        <!--                            <div class="slider-wrapper">-->
+                        <!--                                <div class="swiper mySwiper">-->
+                        <!--                                    <div class="swiper-wrapper">-->
+                        <!--                                        <div class="swiper-slide">-->
+                        <!--                                            <div class="slide-image-wrapper">-->
+                        <!--                                                <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?w=1200&amp;h=675&amp;fit=crop"-->
+                        <!--                                                     alt="مسرحية 1" class="slide-image"/>-->
+                        <!--                                            </div>-->
+                        <!--                                            <div class="slide-content">-->
+                        <!--                                                <div class="slide-year">عام 2004</div>-->
+                        <!--                                                <div class="slide-description">فرقة مسرحية مستقلة أسسها في 2004 تقديم-->
+                        <!--                                                    منتجات فنية عالية الجودة من أجل إمتاع الجمهور، كما تتمركز وتتمثل-->
+                        <!--                                                    رسالتها في-->
+                        <!--                                                </div>-->
+                        <!--                                                <div class="slide-details">المقام الأول حول سد الفجوة بين الفنون عالية-->
+                        <!--                                                    المستوى والفنون الدارجةوفنها في من أفراد المجتمع وذلك-->
+                        <!--                                                </div>-->
+                        <!--                                            </div>-->
+                        <!--                                        </div>-->
+
+                        <!--                                        <div class="swiper-slide">-->
+                        <!--                                            <div class="slide-image-wrapper">-->
+                        <!--                                                <img src="https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?w=1200&amp;h=675&amp;fit=crop"-->
+                        <!--                                                     alt="مسرحية 2" class="slide-image"/>-->
+                        <!--                                            </div>-->
+                        <!--                                            <div class="slide-content">-->
+                        <!--                                                <div class="slide-year">عام 2008</div>-->
+                        <!--                                                <div class="slide-description">عروض مسرحية متميزة تجمع بين الأصالة-->
+                        <!--                                                    والمعاصرة، مع التركيز على تقديم محتوى فني راقي يلامس وجدان الجمهور-->
+                        <!--                                                </div>-->
+                        <!--                                                <div class="slide-details">تقديم تجارب فنية غنية تعكس الهوية الثقافية-->
+                        <!--                                                    وتساهم في تطوير الحركة المسرحية العربية-->
+                        <!--                                                </div>-->
+                        <!--                                            </div>-->
+                        <!--                                        </div>-->
+
+                        <!--                                        <div class="swiper-slide">-->
+                        <!--                                            <div class="slide-image-wrapper">-->
+                        <!--                                                <img src="https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=1200&amp;h=675&amp;fit=crop"-->
+                        <!--                                                     alt="مسرحية 3" class="slide-image"/>-->
+                        <!--                                            </div>-->
+                        <!--                                            <div class="slide-content">-->
+                        <!--                                                <div class="slide-year">عام 2012</div>-->
+                        <!--                                                <div class="slide-description">إنتاجات إبداعية تستخدم أحدث التقنيات-->
+                        <!--                                                    المسرحية مع الحفاظ على جوهر الفن الأصيل-->
+                        <!--                                                </div>-->
+                        <!--                                                <div class="slide-details">تطوير مواهب جديدة وتشجيع الإبداع من خلال ورش-->
+                        <!--                                                    عمل وبرامج تدريبية متخصصة-->
+                        <!--                                                </div>-->
+                        <!--                                            </div>-->
+                        <!--                                        </div>-->
+
+                        <!--                                        <div class="swiper-slide">-->
+                        <!--                                            <div class="slide-image-wrapper">-->
+                        <!--                                                <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=1200&amp;h=675&amp;fit=crop"-->
+                        <!--                                                     alt="مسرحية 4" class="slide-image"/>-->
+                        <!--                                            </div>-->
+                        <!--                                            <div class="slide-content">-->
+                        <!--                                                <div class="slide-year">عام 2016</div>-->
+                        <!--                                                <div class="slide-description">مشاريع فنية طموحة تهدف إلى إثراء المشهد-->
+                        <!--                                                    الثقافي والفني في المنطقة-->
+                        <!--                                                </div>-->
+                        <!--                                                <div class="slide-details">التعاون مع فنانين ومبدعين محليين وعالميين-->
+                        <!--                                                    لتقديم أعمال فنية استثنائية-->
+                        <!--                                                </div>-->
+                        <!--                                            </div>-->
+                        <!--                                        </div>-->
+
+                        <!--                                        <div class="swiper-slide">-->
+                        <!--                                            <div class="slide-image-wrapper">-->
+                        <!--                                                <img src="https://images.unsplash.com/photo-1598387181032-a3103a2db5b3?w=1200&amp;h=675&amp;fit=crop"-->
+                        <!--                                                     alt="مسرحية 5" class="slide-image"/>-->
+                        <!--                                            </div>-->
+                        <!--                                            <div class="slide-content">-->
+                        <!--                                                <div class="slide-year">عام 2020</div>-->
+                        <!--                                                <div class="slide-description">مواصلة المسيرة الفنية بإنتاجات نوعية-->
+                        <!--                                                    تحاكي العصر وتحافظ على القيم الفنية الرفيعة-->
+                        <!--                                                </div>-->
+                        <!--                                                <div class="slide-details">رؤية مستقبلية لتطوير الفن المسرحي وتقديمه-->
+                        <!--                                                    بصورة عصرية تجذب جميع الأجيال-->
+                        <!--                                                </div>-->
+                        <!--                                            </div>-->
+                        <!--                                        </div>-->
+                        <!--                                    </div>-->
+
+                        <!--                                    <div class="swiper-button-next"></div>-->
+                        <!--                                    <div class="swiper-button-prev"></div>-->
+                        <!--                                </div>-->
+                        <!--                            </div>-->
+                        <!--                        </div>-->
+                        <!--news section -->
+                        <section class="news-section">
+                            <div class="container-fluid">
+                                <div class="row  ">
+                                    <div class="col-md-12 mt-5">
+                                        <div class="news-header mb-5">الأخبار</div>
+                                        <div class="container">
+                                            <div class="bg-oo">
+                                                <div class="row">
+
+                                                    <div class="col-md-5 px-0">
+                                                        <img class="w-100  img-news"
+                                                             src="/gamal_yaqout/static/src/images/the-new.jpg" alt="/"
+                                                             style=" object-fit: cover; height: 100%;"/>
+                                                    </div>
+
+                                                    <div class=" title-new-edit col-md-7  ps-0">
+                                                        <div class="new-title p-5">
+                                                            <p>لوريم ايبسوم دولار سيت أميت ,كونسيكتيتور أدايبا يسكينج
+                                                                أليايت,سيت دو أيوسمود تيمبور
+                                                            </p>
+                                                            <p>لوريم ايبسوم دولار سيت أميت ,كونسيكتيتور أدايبا يسكينج
+                                                                أليايت,سيت دو أيوسمود تيمبور
+                                                            </p>
+                                                            <p>لوريم ايبسوم دولار سيت أميت ,كونسيكتيتور أدايبا يسكينج
+                                                                أليايت,سيت دو أيوسمود تيمبور
+                                                            </p>
+                                                        </div>
+                                                        <a href="">
+                                                            <div class="frame-50 ">
+                                                                <img class="group-4098-1-1"
+                                                                     src="/gamal_yaqout/static/src/images/Group-4098-1.png"/>
+                                                            </div>
+                                                        </a>
+                                                    </div>
+
+
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+
+                        <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.4.5/swiper-bundle.min.js"></script>
+                        <script><![CDATA[
+  const swiper = new Swiper('.mySwiper', {
+            slidesPerView: 1,
+            spaceBetween: 30,
+            centeredSlides: true,
+            loop: true,
+            speed: 600,
+            autoplay: {
+                delay: 3500,
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+            },
+            navigation: {
+                nextEl: '.swiper-button-prev',
+                prevEl: '.swiper-button-next',
+            },
+            keyboard: {
+                enabled: true,
+            },
+            breakpoints: {
+                640: {
+                    slidesPerView: 2,
+                    spaceBetween: 40,
+                },
+                768: {
+                    slidesPerView: 3,
+                    spaceBetween: 50,
+                },
+                1024: {
+                    slidesPerView: 4,
+                    spaceBetween: 60,
+                },
+            },
+        });
+        
+
+   ]]>
+                        </script>
+
+                    </body>
+                </div>
+            </t>
+        </template>
+
+    </data>
+</odoo>

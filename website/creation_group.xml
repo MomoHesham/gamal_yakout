@@ -1,0 +1,430 @@
+<?xml version="1.0"?>
+<odoo>
+    <data>
+        <template id="creation_group">
+            <t t-call="website.layout">
+                <div id="wrap">
+                    <head>
+                        <meta charset="UTF-8"/>
+                        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+                        <title>Creation Gro/p - فرقة الإبداع المسرحية</title>
+                        <!-- Google Fonts -->
+                        <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;700&amp;display=swap"
+                              rel="stylesheet"/>
+
+                        <style>
+                            /* Base Styles */
+                            body {
+                            font-family: 'El Messiri', sans-serif;
+                            background: white;
+                            overflow-x: hidden;
+                            direction: rtl
+                            ;
+                            }
+
+                            /* Hero Section */
+                            .hero-section {
+                            position: relative;
+                            height: 100vh;
+                            min-height: 600px;
+                            background: url('/gamal_yaqout/static/src/images/creation-group.png') center/cover;
+                            display: flex;
+                            align-items: center;
+                            padding: 2rem 0;
+                            }
+
+                            .hero-content {
+                            text-align: center;
+                            color: #103D46;
+                            }
+
+                            .hero-title {
+                            font-size:4rem;
+                            font-weight: 500;
+                            font-family: "El Messiri";
+                            line-height: 4.1875rem;
+                            text-shadow: 3px 3px 3px rgba(137, 158, 169, 0.25);
+                            margin-bottom: 2rem;
+                            }
+
+                            .hero-description {
+                            font-size: 1.5625rem;
+                            font-weight: 400;
+                            line-height: 3rem;
+                            max-width: 800px;
+                            margin: 0 auto;
+                            }
+
+                            /* Strategy Section */
+                            .strategy-section {
+                            padding: 4rem 0;
+                            background: white;
+                            }
+
+                            .strategy-title {
+                            color: #103D46;
+                            font-size: 3rem;
+                            font-family: "El Messiri";
+                            font-weight: 400;
+                            line-height: 3.125rem;
+                            text-shadow: 3px 3px 3px rgba(0, 0, 0, 0.25);
+                            text-align: right;
+                            margin-bottom: 3rem;
+                            }
+
+                            .strategy-image {
+                            width: 186px;
+                            height: 186px;
+                            border-radius: 8px;
+                            object-fit: cover;
+                            margin: 0 auto;
+                            }
+
+                            /* Show Info Section */
+                            .show-info-section {
+                            padding: 4rem 0;
+                            background: white;
+                            }
+
+                            .show-header {
+                            display: flex;
+                            align-items: center;
+                            margin-bottom: -14px;
+                            }
+
+                            .show-title {
+                            color: #5E5E5E;
+                            font-size: 30px;
+                            font-weight: 700;
+                            line-height: 4.1875rem;
+                            text-align: right;
+                            }
+
+                            .show-number {
+                            color: #899EA9;
+                            font-size:30px;
+                            font-weight: 700;
+                            line-height: 4.1875rem;
+                            text-align: right;
+                            }
+
+                            .dashed-line-4 {
+                            position: relative;
+                            width: 100%;
+                            height: 3px;
+                            margin: 20px 0;
+                            }
+
+                            .dashed-line-4::before {
+                            content: '';
+                            position: absolute;
+                            width: 100%;
+                            height: 100%;
+                            background: repeating-linear-gradient(
+                            to right,
+                            #257484 0px,
+                            #257484 15px,
+                            transparent 15px,
+                            transparent 23px
+                            );
+                            }
+
+                            .show-card {
+                            background: #F9F9F9;
+                            box-shadow: 3px 12px 12px 2px rgba(209, 209, 209, 0.42);
+                            padding: 2rem;
+                            border-radius: 8px;
+                            }
+
+                            .show-details {
+                            padding: 1rem 0;
+                            }
+
+                            .detail-row {
+                            display: flex;
+                            justify-content: space-between;
+                            align-items: start;
+                            flex-direction: column;
+                            border-bottom: 1px solid #eee;
+                            }
+
+                            .detail-row:last-child {
+                            border-bottom: none;
+                            margin-bottom: 0;
+                            }
+
+                            .detail-label {
+                            color: #257484;
+                            font-size:30px;
+                            font-weight: 700;
+                            line-height: 4.1875rem;
+                            text-align: right;
+                            }
+
+                            .detail-value {
+                            color: #515151;
+                            font-size:25px;
+                            font-weight: 700;
+                            line-height: 4.1875rem;
+                            text-align: right;
+                            }
+
+                            .show-image {
+                            width: 100%;
+                            height: 370px;
+                            object-fit: cover;
+                            border-radius: 8px;
+                            }
+
+                            /* Responsive Design */
+                            @media (max-width: 1200px) {
+                            .hero-title {
+                            font-size: 4.5rem;
+                            }
+
+                            .strategy-title {
+                            font-size: 4rem;
+                            }
+
+                            .show-title {
+                            font-size: 2.5rem;
+                            }
+
+                            .show-number {
+                            font-size: 3rem;
+                            }
+
+                            .detail-label {
+                            font-size: 2rem;
+                            }
+
+                            .detail-value {
+                            font-size: 1.5rem;
+                            }
+                            }
+
+                            @media (max-width: 768px) {
+                            .hero-section {
+                            height: 80vh;
+                            min-height: 500px;
+                            padding: 1rem;
+                            }
+
+                            .hero-title {
+                            font-size: 3rem;
+                            line-height: 3.5rem;
+                            margin-bottom: 1.5rem;
+                            }
+
+                            .hero-description {
+                            font-size: 1.2rem;
+                            line-height: 2rem;
+                            padding: 0 1rem;
+                            }
+
+                            .strategy-title {
+                            font-size: 2.5rem;
+                            line-height: 3rem;
+                            margin-bottom: 2rem;
+                            }
+
+                            .strategy-image {
+                            width: 200px;
+                            height: 200px;
+                            }
+
+                            .show-header {
+                            flex-direction: column;
+                            align-items: center;
+                            text-align: center;
+                            }
+
+                            .show-title {
+                            font-size: 1.8rem;
+                            line-height: 2.5rem;
+                            margin-bottom: 0.5rem;
+                            }
+
+                            .show-number {
+                            font-size: 2.5rem;
+                            line-height: 3rem;
+                            }
+
+                            .show-card {
+                            padding: 1.5rem;
+                            }
+
+                            .detail-row {
+                            flex-direction: column;
+                            text-align: center;
+                            margin-bottom: 1.5rem;
+                            }
+
+                            .detail-label {
+                            font-size: 1.8rem;
+                            line-height: 2.5rem;
+                            margin-bottom: 0.5rem;
+                            }
+
+                            .detail-value {
+                            font-size: 1.3rem;
+                            line-height: 2rem;
+                            }
+
+                            .show-image {
+                            height: 250px;
+                            margin-top: 1rem;
+                            }
+                            }
+
+                            @media (max-width: 576px) {
+                            .hero-title {
+                            font-size: 2.2rem;
+                            line-height: 2.8rem;
+                            }
+
+                            .hero-description {
+                            font-size: 1rem;
+                            line-height: 1.6rem;
+                            }
+
+                            .strategy-title {
+                            font-size: 2rem;
+                            line-height: 2.5rem;
+                            }
+
+                            .strategy-image {
+                            width: 150px;
+                            height: 150px;
+                            }
+
+                            .show-title {
+                            font-size: 1.5rem;
+                            line-height: 2rem;
+                            }
+
+                            .show-number {
+                            font-size: 2rem;
+                            line-height: 2.5rem;
+                            }
+
+                            .show-card {
+                            padding: 1rem;
+                            margin: 0 0.5rem;
+                            }
+
+                            .detail-label {
+                            font-size: 1.5rem;
+                            line-height: 2rem;
+                            }
+
+                            .detail-value {
+                            font-size: 1.1rem;
+                            line-height: 1.5rem;
+                            }
+
+                            .show-image {
+                            height: 200px;
+                            }
+                            }
+
+                            /* Custom container */
+                            .container-custom {
+                            max-width: 1920px;
+                            margin: 0 auto;
+                            padding: 0 15px;
+                            }
+                        </style>
+                    </head>
+                    <body>
+                        <!-- Hero Section -->
+                        <section class="hero-section">
+                            <div class="container">
+                                <div class="row h-100 align-items-center justify-content-end">
+                                    <div class="col-lg-6 col-md-10 col-12">
+                                        <div class="hero-content">
+                                            <h1 class="hero-title">Creation Group</h1>
+                                            <div class="hero-description">
+                                                ه فرقة مسرحية مستقلة أسسها ف 2004 تقديم منتجات فنية عالية الجودة من أجل
+                                                إمتاع الجمهور، كما تتمركز المقام الأول حول سد الفجوة ب ي الفنون عالية
+                                                المستوى والفنون الدارجةؤيتها ف من أف
+                                                <br/>
+                                                راد المجتمع وذلك تضمن الجودة والمتعة. إن الهدف الرئيس للمؤسسة هو الفنون
+                                                الآدائية بما فيها الم بتقديم النوع ي وبالآلية ال ر اختيار وتدريب العناصر
+                                                الب ر سرية، وتطبيق ت
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Strategy Section -->
+                        <section class="strategy-section">
+                            <div class="container">
+                                <div class="row">
+                                    <div class="col-lg-8 col-md-10 col-12">
+                                        <h2 class="strategy-title">الاستراتيجية المدرسة</h2>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-lg-4 col-md-6 col-12">
+                                        <img src="/gamal_yaqout/static/src/images/pdf.png" alt="استراتيجية المدرسة"
+                                             class="strategy-image"/>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Show Info Section -->
+                        <section class="show-info-section">
+                            <div class="container-custom">
+                                <div class="row">
+                                    <div class="col-12">
+                                        <div class="show-header">
+                                            <div class="show-number">01-</div>
+                                            <div class="show-title">إسم العرض يىبشتلاسىنئلاٍل</div>
+                                        </div>
+                                        <div class="divider-line"></div>
+                                    </div>
+                                </div>
+
+                                <div class="row">
+                                    <div class="col-12">
+                                        <div class="dashed-line-4"></div>
+                                        <div class="show-card">
+                                            <div class="row">
+                                                <div class="col-lg-8 col-md-7 col-12">
+                                                    <div class="show-details">
+                                                        <div class="detail-row">
+                                                            <div class="detail-label">التأليف</div>
+                                                            <div class="detail-value">الهيئة العربية للمسرح</div>
+                                                        </div>
+                                                        <div class="detail-row">
+                                                            <div class="detail-label">إخراج</div>
+                                                            <div class="detail-value">إسم المخرج</div>
+                                                        </div>
+                                                        <div class="detail-row">
+                                                            <div class="detail-label">سنة</div>
+                                                            <div class="detail-value">2012</div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-lg-4 col-md-5 col-12">
+                                                    <img src="/gamal_yaqout/static/src/images/gallery4.jpeg"
+                                                         alt="صورة العرض"
+                                                         class="show-image"/>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                    </body>
+                </div>
+            </t>
+        </template>
+
+    </data>
+</odoo>

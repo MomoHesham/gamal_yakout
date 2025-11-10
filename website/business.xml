@@ -1,0 +1,852 @@
+<?xml version="1.0"?>
+<odoo>
+    <data>
+        <template id="business">
+            <t t-call="website.layout">
+                <div id="wrap">
+                    <head>
+                        <meta charset="UTF-8"/>
+                        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+                        <title>الأعمال التمثيلية</title>
+                        <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;600;700&amp;family=Noto+Sans+Arabic:wght@400;600;700&amp;display=swap"
+                              rel="stylesheet"/>
+                        <style>
+                            * {
+                            margin: 0;
+                            padding: 0;
+                            box-sizing: border-box;
+                            }
+
+                            body {
+                            font-family: 'Noto Sans Arabic', 'El Messiri', sans-serif;
+                            background: white;
+                            direction: rtl;
+                            overflow-x: hidden;
+                            }
+
+                            /* Hero Section */
+                            .hero-section {
+                            position: relative;
+                            height: 114vh;
+                            width: 100%;
+                            <!--                            background: linear-gradient(45deg, #D9D9D9, #f0f0f0);-->
+                            display: flex;
+                            align-items: center;
+                            justify-content: start;
+                            overflow: hidden;
+                            }
+
+                            .hero-background {
+                            position: absolute;
+                            width: 100%;
+                            height: 100%;
+                            background-image: url('/gamal_yaqout/static/src/images/Intersect.png');
+                            z-index: 1;
+                            background-size: cover;
+                            background-repeat: no-repeat;
+                            background-position:center;
+                            }
+
+                            .hero-content {
+                            position: relative;
+                            z-index: 2;
+                            text-align: center;
+                            color: black;
+                            font-size:80px;
+                            font-family: 'El Messiri', sans-serif;
+                            font-weight: 400;
+                            line-height: 67px;
+                            margin-right: 4rem;
+                            text-shadow: 5px 10px 15px rgba(255, 255, 255, 1.00);
+                            }
+
+                            /* Main Content */
+                            .main-content {
+                            <!--                            padding: 50px 90px;-->
+                            <!--                            max-width: 1920px;-->
+                            margin: 0 auto;
+                            }
+
+                            .main-title {
+                            width: 100%;
+                            max-width: 1286px;
+                            margin: 0 auto 20px;
+                            text-align: right;
+                            color: black;
+                            font-size:36px;
+                            font-family: 'Noto Sans Arabic', sans-serif;
+                            font-weight: 600;
+                            line-height: 67px;
+                            }
+                            .subtitle{
+                            color: #257484;
+                            text-align: right;
+                            font-family: "El Messiri";
+                            font-size: 35px;
+                            font-style: normal;
+                            position: relative;
+                            font-weight: 700;
+                            left: 9%;
+                            top: 50px;
+                            <!--                            line-height: 67px;-->
+                            }
+
+                            .main-description {
+                            width: 100%;
+                            max-width: 1710px;
+                            margin: 0 auto 60px;
+                            text-align: right;
+                            color: #257484;
+                            font-size: 20px;
+                            font-family: 'Noto Sans Arabic', sans-serif;
+                            font-weight: 600;
+                            line-height: 57px;
+                            }
+
+                            /* Shows Container */
+                            .shows-container {
+                            display: flex;
+                            flex-direction: column;
+                            gap: 16px;
+                            width: 85%;
+                            margin: 0 auto;
+                            }
+
+                            /* Show Item */
+                            .show-item {
+                            width: 100%;
+                            height: 294px;
+                            position: relative;
+                            display: flex;
+                            flex-direction: row-reverse;
+                            align-items: flex-start;
+                            gap: 93px;
+                            }
+
+                            .show-content {
+                            flex: 1;
+                            width: 90%;
+                            padding-top: 105px;
+                            }
+
+                            /* Dashed Line */
+                            .dashed-line {
+                            position: relative;
+                            width: 100%;
+                            height: 4px;
+                            margin-bottom: 48px;
+                            background: repeating-linear-gradient(
+                            to right,
+                            #257484 0px,
+                            #257484 20px,
+                            transparent 20px,
+                            transparent 30px
+                            );
+                            }
+
+                            /* Show Details */
+                            .show-details {
+                            display: flex;
+                            justify-content: flex-start;
+                            align-items: flex-end;
+                            gap: 50px;
+                            padding: 0 40px 0 16px;
+                            }
+
+                            .detail-group {
+                            display: flex;
+                            align-items: center;
+                            gap: 0px;
+                            flex-direction: column;
+                            }
+
+                            .detail-label {
+                            text-align: right;
+                            color: black;
+                            font-size: 20px;
+                            font-family: 'El Messiri', sans-serif;
+                            font-weight: 700;
+                            line-height: 67px;
+                            }
+
+                            .detail-value {
+                            text-align: center;
+                            color: #257484;
+                            font-size: 20px;
+                            font-family: 'El Messiri', sans-serif;
+                            font-weight: 700;
+                            line-height: 67px;
+                            width: max-content;
+
+                            }
+
+                            .vertical-divider {
+                            width: 2px;
+                            height: 118px;
+                            background: black;
+                            transform: rotate(0deg);
+                            }
+
+                            /* Show Meta */
+                            .show-meta {
+                            display: flex;
+                            align-items: flex-start;
+                            gap: 93px;
+                            position: absolute;
+                            z-index: 1;
+                            left: 82%;
+                            flex-direction: row-reverse;
+                            padding-top: 0;
+                            top: -35px;
+                            }
+
+                            .show-image-container {
+                            display: flex;
+                            flex-direction: column;
+                            justify-content: center;
+                            align-items: center;
+                            gap: 16px;
+                            position: relative;
+                            top: 111px;
+                            left:8%;
+                            }
+
+                            .show-image {
+                            width: 112px;
+                            height: 66px;
+                            border-radius: 50%;
+                            object-fit: cover;
+                            background: #257484;
+                            }
+
+                            .show-number-container {
+                            width: 112px;
+                            height: 291px;
+                            padding: 72px 0;
+                            display: flex;
+                            flex-direction: column;
+                            justify-content: center;
+                            align-items: center;
+                            }
+
+                            .show-number {
+                            color: #899EA9;
+                            font-size: 50px;
+                            font-family: 'El Messiri', sans-serif;
+                            font-weight: 700;
+                            line-height: 70px;
+                            text-align: right;
+                            }
+
+                            /* Responsive Design */
+                            @media (max-width: 2560px){
+                            .show-image {
+                            width: 105px;
+                            height: 105px;
+                            }
+                            .show-image-container {
+                            top: 89px;
+                            left: 8%;
+                            }
+                            }
+                            @media (max-width: 1400px) {
+                            <!--                            .main-content {-->
+                            <!--                            padding: 40px 60px;-->
+                            <!--                            }-->
+
+                            .hero-content {
+                            font-size: 100px;
+                            }
+
+                            .main-title {
+                            font-size: 50px;
+                            }
+
+                            .show-details {
+                            gap: 60px;
+                            }
+                            }
+
+                            /* Tablet Landscape */
+                            @media (max-width: 1024px) {
+                            .show-meta{
+                            left: 73%;
+                            top: -37px;
+                            }
+                            <!--                            .main-content {-->
+                            <!--                            padding: 30px 40px;-->
+                            <!--                            }-->
+
+                            .hero-content {
+                            font-size: 80px;
+                            line-height: 90px;
+                            }
+
+                            .main-title {
+                            font-size: 45px;
+                            line-height: 55px;
+                            }
+
+                            .main-description {
+                            font-size: 20px;
+                            line-height: 40px;
+                            }
+
+                            .show-details {
+                            gap: 40px;
+                            padding: 0 20px;
+                            align-items: start;
+                            }
+
+                            .detail-label {
+                            font-size: 24px;
+                            line-height: 45px;
+                            }
+
+                            .detail-value {
+                            font-size: 20px;
+                            line-height: 45px;
+                            }
+
+                            .show-number {
+                            font-size: 60px;
+                            }
+                            }
+
+                            /* Tablet Portrait */
+                            @media (max-width: 768px) {
+                            .cats-div .title{
+                            font-size: 24px !important;
+                            width: max-content;
+                            margin-bottom: 20px;
+                            }
+                            .subtitle {
+                            position: relative;
+                            left: 9%;
+                            top: 0px;
+                            padding-bottom: 32px;
+                            }
+                            .hero-section {
+                            height: 500px;
+                            }
+                            .show-meta{
+                            left: 73%;
+                            top: -25px;
+                            }
+                            .show-image{
+                            width: 77px;
+                            height: 77px;
+                            }
+                            .show-image-container {
+                            top: 10px;
+                            left: 0%;
+                            }
+
+                            .hero-content {
+                            font-size: 60px;
+                            line-height: 70px;
+                            padding: 0 20px;
+                            }
+
+                            <!--                            .main-content {-->
+                            <!--                            padding: 30px 20px;-->
+                            <!--                            }-->
+
+                            .main-title {
+                            font-size: 36px;
+                            line-height: 50px;
+                            margin-bottom: 25px;
+                            }
+
+                            .main-description {
+                            font-size: 18px;
+                            line-height: 32px;
+                            margin-bottom: 40px;
+                            }
+
+                            .show-item {
+                            height: auto;
+                            gap: 30px;
+                            margin-bottom: 30px;
+                            }
+
+                            .show-content {
+                            padding-top: 20px;
+                            }
+
+                            .show-details {
+                            flex-direction: column;
+                            gap: 25px;
+                            text-align: center;
+                            padding: 0 10px;
+                            align-items: start;
+                            }
+
+                            .detail-group {
+                            flex-direction: column;
+                            gap: 8px;
+                            align-items: start;
+                            }
+
+                            .detail-label {
+                            font-size: 22px;
+                            line-height: 35px;
+                            }
+
+                            .detail-value {
+                            font-size: 18px;
+                            line-height: 30px;
+                            text-align: right;
+                            }
+
+                            .vertical-divider {
+                            display: none;
+                            }
+
+                            .show-meta {
+                            justify-content: center;
+                            gap: 30px;
+                            order: -1;
+                            }
+
+                            .show-number {
+                            font-size: 50px;
+                            line-height: 60px;
+                            }
+
+                            .show-number-container {
+                            height: auto;
+                            padding: 20px 0;
+                            }
+                            }
+
+                            /* Mobile */
+                            @media (max-width: 480px) {
+                            .cats-div {
+                            padding: 0px !important;
+                            }
+                            .cats-div .title{
+                            font-size: 20px !important;
+                            }
+                            .flex-cats{
+                            flex-direction: column !important;
+                            }
+                            .border-cat{
+                            border-left: 0px #257484 solid !important;
+                            border-bottom:2px #257484 solid;
+                            }
+                            .subtitle {
+                            font-size: 25px;
+                            width: max-content;
+                            left: 25%;
+                            }
+                            .hero-section {
+                            height: 400px !important;
+                            }
+                            .hero-content {
+                            margin-right: 0rem;
+                            }
+                            .shows-container{
+                            width: 66%;
+                            }
+                            .show-meta {
+                            left: 56% !important;
+                            top: -27px !important;
+                            }
+                            .show-image-container {
+                            top: 8px;
+                            left: -8%;
+                            }
+                            .hero-content {
+                            font-size: 40px;
+                            line-height: 50px;
+                            padding: 0 15px;
+                            }
+
+                            <!--                            .main-content {-->
+                            <!--                            padding: 20px 15px;-->
+                            <!--                            }-->
+
+                            .main-title {
+                            font-size: 28px;
+                            line-height: 40px;
+                            margin-block: 20px;
+                            }
+
+                            .main-description {
+                            font-size: 16px;
+                            line-height: 28px;
+                            margin-bottom: 30px;
+                            }
+
+                            .show-item {
+                            gap: 20px;
+                            margin-bottom: 25px;
+                            }
+
+                            .show-content {
+                            padding-top: 15px;
+                            }
+
+                            .dashed-line {
+                            margin-bottom: 30px;
+                            }
+
+                            .show-details {
+                            gap: 20px;
+                            padding: 0 5px;
+                            align-items: start;
+                            }
+
+                            .detail-label {
+                            font-size: 18px;
+                            line-height: 28px;
+                            }
+
+                            .detail-value {
+                            font-size: 16px;
+                            line-height: 24px;
+                            text-align: right;
+                            }
+
+                            .show-meta {
+                            gap: 20px;
+                            }
+
+                            .show-number {
+                            font-size: 32px;
+                            line-height: 50px;
+                            }
+
+                            .show-image {
+                            width: 68px;
+                            height: 68px;
+                            }
+                            }
+
+                            /* Extra Small Mobile */
+                            @media (max-width: 376px) {
+                            .hero-content {
+                            font-size: 32px;
+                            line-height: 40px;
+                            }
+                            .show-meta {
+                            left: 47% !important;
+                            top: -24px !important;
+                            }
+                            .show-image-container {
+                            top: 4px !important;
+                            left: 10% !important;
+                            }
+
+                            .main-title {
+                            font-size: 24px;
+                            line-height: 35px;
+                            }
+
+                            .main-description {
+                            font-size: 14px;
+                            line-height: 24px;
+                            }
+
+                            .detail-label {
+                            font-size: 16px;
+                            line-height: 25px;
+                            }
+
+                            .detail-value {
+                            font-size: 14px;
+                            line-height: 22px;
+                            }
+
+                            .show-number {
+                            font-size: 35px;
+                            line-height: 45px;
+                            }
+                            }
+                            /* Extra Small Mobile */
+                            @media (max-width: 321px) {
+                            .show-number {
+                            font-size: 30px;
+                            }
+                            .show-meta {
+                            left: 34% !important;
+                            top: -24px !important;
+                            }
+
+                            }
+                        </style>
+                    </head>
+                    <body>
+                        <!-- Hero Section -->
+                        <section class="hero-section">
+                            <div class="hero-background"></div>
+                            <div class="hero-content">الأعمال التمثيلية</div>
+                        </section>
+
+                        <!-- Main Content -->
+
+                        <main class="main-content container">
+                            <h1 class="main-title">العروض التي قام د.جمال ياقوت بالتمثيل بها</h1>
+                            <div class="flex-cats"
+                                 style="padding: 8px; display: flex; gap: 16px; justify-content: flex-start; align-items: flex-start;">
+                                <!-- للكبار -->
+                                <div class="cats-div border-cat"
+                                     style="flex: 1;padding: 0px 52px;border-left: 2px #257484 solid;display: flex; flex-direction: column; align-items: flex-start;">
+                                    <div class="title" style="font-size: 30px;font-weight: 600; color: #257484;">
+                                        نصوص مسرحية للكبار
+                                    </div>
+                                    <div class="main-description"
+                                         style="display: flex; flex-wrap: wrap; gap: 8px; justify-content:flex-start; width: 100%;">
+                                        <div>
+                                            اه يا بلد
+                                        </div>
+                                        <div>
+                                            حلم ليلة
+                                        </div>
+                                        <div>
+                                            على الحافة
+                                        </div>
+                                        <div>
+                                            صوت الصمت
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- للأطفال -->
+                                <div class="cats-div "
+                                     style="flex: 1;padding: 0px 52px; display: flex; flex-direction: column; align-items: flex-start;">
+                                    <div class="title" style="font-size: 30px;font-weight: 600; color: #257484;">
+                                        نصوص مسرحية للأطفال
+                                    </div>
+                                    <div class="main-description"
+                                         style="display: flex; flex-wrap: wrap; gap: 8px; justify-content:flex-start; width: 100%;">
+                                        <div>
+                                            مغامرات الأرنب
+                                        </div>
+                                        <div>
+                                            رحلة العصفور
+                                        </div>
+                                        <div>
+                                            القط والفأر
+                                        </div>
+                                        <div>
+                                            مدينة الألعاب
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <p class="main-description">
+                                العروض التي قام د.جمال ياقوت بالتمثيل بها العروض التي قام د.جمال ياقوت بالتمثيل بها
+                                العروض التي قام د.جمال ياقوت بالتمثيل بها العروض التي قام د.جمال ياقوت بالتمثيل
+                                بهاالعروض التي قام د.جمال ياقوت بالتمثيل بهاالعروض التي قام د.جمال ياقوت بالتمثيل
+                                بهاالعروض التي قام د.جمال ياقوت بالتمثيل بهاالعروض التي قام د.جمال ياقوت بالتمثيل
+                                بهاالعروض التي قام د.جمال ياقوت بالتمثيل بهاالعروض التي قام د.جمال ياقوت بالتمثيل
+                                بهاالعروض التي قام د.جمال ياقوت بالتمثيل بهاالعروض التي قام د.جمال ياقوت بالتمثيل
+                                بهاالعروض التي قام د.جمال ياقوت بالتمثيل بهاالعروض التي قام د.جمال ياقوت بالتمثيل
+                                بهاالعروض التي قام د.جمال ياقوت بالتمثيل بهاالعروض التي قام د.جمال ياقوت بالتمثيل
+                                بهاالعروض التي قام د.جمال
+                            </p>
+
+                            <!-- Shows Container -->
+                            <div class="shows-container container">
+                                <div class="subtitle" style="">
+                                    نصوص مسرحية للأطفال
+                                </div>
+                                <!-- Show Item 1 -->
+                                <div class="show-item">
+
+                                    <div class="show-content">
+                                        <div class="dashed-line"></div>
+                                        <div class="show-meta">
+                                            <div class="show-image-container">
+                                                <div class="show-image"></div>
+                                            </div>
+                                            <div class="show-number-container">
+                                                <div class="show-number">01-</div>
+                                            </div>
+                                        </div>
+                                        <div class="show-details">
+                                            <div class="detail-group">
+                                                <div class="detail-label">المؤلف</div>
+                                                <div class="detail-value">جمال ياقوت</div>
+                                            </div>
+                                            <div class="vertical-divider"></div>
+                                            <div class="detail-group">
+                                                <div class="detail-label">جهة الإنتاج</div>
+                                                <div class="detail-value">كلية التجارة - جامعة الإسكندرية</div>
+                                            </div>
+                                            <div class="vertical-divider"></div>
+                                            <div class="detail-group">
+                                                <div class="detail-value">1986</div>
+                                                <div class="detail-label">السنة</div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                </div>
+
+                                <!-- Show Item 2 -->
+                                <div class="show-item">
+                                    <div class="show-content">
+                                        <div class="dashed-line"></div>
+                                        <div class="show-meta">
+                                            <div class="show-image-container">
+                                                <div class="show-image"></div>
+                                            </div>
+                                            <div class="show-number-container">
+                                                <div class="show-number">02-</div>
+                                            </div>
+                                        </div>
+                                        <div class="show-details">
+                                            <div class="detail-group">
+                                                <div class="detail-label">المؤلف</div>
+                                                <div class="detail-value">جمال ياقوت</div>
+                                            </div>
+                                            <div class="vertical-divider"></div>
+                                            <div class="detail-group">
+                                                <div class="detail-label">جهة الإنتاج</div>
+                                                <div class="detail-value">كلية التجارة - جامعة الإسكندرية</div>
+                                            </div>
+                                            <div class="vertical-divider"></div>
+                                            <div class="detail-group">
+                                                <div class="detail-value">1986</div>
+                                                <div class="detail-label">السنة</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Show Item 3 -->
+                                <div class="show-item">
+                                    <div class="show-content">
+                                        <div class="dashed-line"></div>
+                                        <div class="show-meta">
+                                            <div class="show-image-container">
+                                                <div class="show-image"></div>
+                                            </div>
+                                            <div class="show-number-container">
+                                                <div class="show-number">03-</div>
+                                            </div>
+                                        </div>
+                                        <div class="show-details">
+                                            <div class="detail-group">
+                                                <div class="detail-label">المؤلف</div>
+                                                <div class="detail-value">جمال ياقوت</div>
+                                            </div>
+                                            <div class="vertical-divider"></div>
+                                            <div class="detail-group">
+                                                <div class="detail-label">جهة الإنتاج</div>
+                                                <div class="detail-value">كلية التجارة - جامعة الإسكندرية</div>
+                                            </div>
+                                            <div class="vertical-divider"></div>
+                                            <div class="detail-group">
+                                                <div class="detail-value">1986</div>
+                                                <div class="detail-label">السنة</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Show Item 4 -->
+                                <div class="show-item">
+                                    <div class="show-content">
+                                        <div class="dashed-line"></div>
+                                        <div class="show-meta">
+                                            <div class="show-image-container">
+                                                <div class="show-image"></div>
+                                            </div>
+                                            <div class="show-number-container">
+                                                <div class="show-number">04-</div>
+                                            </div>
+                                        </div>
+                                        <div class="show-details">
+                                            <div class="detail-group">
+                                                <div class="detail-label">المؤلف</div>
+                                                <div class="detail-value">جمال ياقوت</div>
+                                            </div>
+                                            <div class="vertical-divider"></div>
+                                            <div class="detail-group">
+                                                <div class="detail-label">جهة الإنتاج</div>
+                                                <div class="detail-value">كلية التجارة - جامعة الإسكندرية</div>
+                                            </div>
+                                            <div class="vertical-divider"></div>
+                                            <div class="detail-group">
+                                                <div class="detail-value">1986</div>
+                                                <div class="detail-label">السنة</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Show Item 5 -->
+                                <div class="show-item">
+                                    <div class="show-content">
+                                        <div class="dashed-line"></div>
+                                        <div class="show-meta">
+                                            <div class="show-image-container">
+                                                <div class="show-image"></div>
+                                            </div>
+                                            <div class="show-number-container">
+                                                <div class="show-number">05-</div>
+                                            </div>
+                                        </div>
+                                        <div class="show-details">
+                                            <div class="detail-group">
+                                                <div class="detail-label">المؤلف</div>
+                                                <div class="detail-value">جمال ياقوت</div>
+                                            </div>
+                                            <div class="vertical-divider"></div>
+                                            <div class="detail-group">
+                                                <div class="detail-label">جهة الإنتاج</div>
+                                                <div class="detail-value">كلية التجارة - جامعة الإسكندرية</div>
+                                            </div>
+                                            <div class="vertical-divider"></div>
+                                            <div class="detail-group">
+                                                <div class="detail-value">1986</div>
+                                                <div class="detail-label">السنة</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Show Item 6 -->
+                                <div class="show-item">
+                                    <div class="show-content">
+                                        <div class="dashed-line"></div>
+                                        <div class="show-meta">
+                                            <div class="show-image-container">
+                                                <div class="show-image"></div>
+                                            </div>
+                                            <div class="show-number-container">
+                                                <div class="show-number">06-</div>
+                                            </div>
+                                        </div>
+                                        <div class="show-details">
+                                            <div class="detail-group">
+                                                <div class="detail-label">المؤلف</div>
+                                                <div class="detail-value">جمال ياقوت</div>
+                                            </div>
+                                            <div class="vertical-divider"></div>
+                                            <div class="detail-group">
+                                                <div class="detail-label">جهة الإنتاج</div>
+                                                <div class="detail-value">كلية التجارة - جامعة الإسكندرية</div>
+                                            </div>
+                                            <div class="vertical-divider"></div>
+                                            <div class="detail-group">
+                                                <div class="detail-value">1986</div>
+                                                <div class="detail-label">السنة</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </main>
+                    </body>
+                </div>
+            </t>
+        </template>
+
+    </data>
+</odoo>

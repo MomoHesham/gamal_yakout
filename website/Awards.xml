@@ -1,0 +1,573 @@
+<?xml version="1.0"?>
+<odoo>
+    <data>
+        <template id="Awards">
+            <t t-call="website.layout">
+                <div id="wrap">
+                    <head>
+                        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+                        <title>الجوائز</title>
+                        <!-- Google Fonts -->
+                        <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;700&amp;family=Noto+Sans+Arabic:wght@400;800&amp;display=swap"
+                              rel="stylesheet"/>
+                        <style>
+                            :root {
+                            --primary-pink: #BE4383;
+                            --secondary-cyan: #29C8BD;
+                            --bg-yellow: #FCECBD;
+                            --bg-blue: #D4F5FF;
+                            }
+
+
+                            /* Hero Section */
+                            .hero-section {
+                            position: relative;
+                            min-height: 400px;
+                            background: url('/gamal_yaqout/static/src/images/p.png') center/cover;
+                            display: flex;
+                            align-items: center;
+                            justify-content: space-between;
+                            padding: 2rem;
+                            direction: rtl;
+                            }
+
+                            .hero-subtitle {
+                            color: white;
+                            font-size: 2.5rem;
+                            font-weight: 400;
+                            text-align: right;
+                            line-height: 1.2;
+                            direction: rtl;
+                            }
+
+                            .hero-title {
+                            color: black;
+                            margin-left: 60px;
+                            font-size: 5.25rem;
+                            font-weight: 400;
+                            text-shadow: 0px 4px 4px rgba(255, 255, 255, 0.25);
+                            }
+
+
+                            @media (max-width: 768px) {
+                            .hero-section {
+                            height: 78vh;
+                            min-height: 300px;
+                            flex-direction: column;
+                            text-align: center;
+                            padding: 1rem;
+                            }
+
+                            .hero-title {
+                            font-size: 2.5rem;
+                            margin-top: 1rem ;
+                            text-align: center;
+                            }
+
+                            .hero-subtitle {
+                            font-size: 1.6rem;
+                            order: 1;
+                            margin-top:3rem;
+                            }
+                            }
+
+
+                            body {
+                            font-family: 'Noto Sans Arabic', sans-serif;
+
+                            min-height: 100vh;
+                            font-family: 'El Messiri', serif;
+                            }
+
+
+                            .header-section {
+                            display: flex;
+                            flex-direction: column;
+                            align-items: flex-end;
+                            gap: 2rem;
+                            margin-bottom: 2rem;
+                            }
+
+                            @media (min-width: 992px) {
+                            .header-section {
+                            flex-direction: row;
+                            justify-content: flex-end;
+                            align-items: center;
+                            }
+                            }
+
+                            .title-group {
+                            display: flex;
+                            align-items: center;
+                            flex-direction: row;
+                            gap: 1rem;
+                            }
+
+                            .title-text {
+                            color: var(--primary-pink);
+                            font-size: 3rem;
+                            font-weight: 700;
+                            line-height: 1;
+                            }
+
+                            .subtitle-text {
+                            color: var(--primary-pink);
+                            font-size: 2rem;
+                            font-weight: 400;
+                            line-height: 1;
+                            }
+
+                            .year-box {
+                            position: relative;
+                            background-color: white;
+                            border-radius: 1.5rem;
+                            outline: 2px solid var(--primary-pink);
+                            padding: 1rem 1.5rem;
+                            overflow: hidden;
+                            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+                            width: 15rem; /* Fixed width for the box */
+                            height: 7.5rem; /* Fixed height for the box */
+                            }
+
+                            .year-bg-text {
+                            position: absolute;
+                            left: 50%;
+                            top: 50%;
+                            transform: translate(-50%, -50%);
+                            color: rgba(190, 67, 131, 0.13);
+                            font-size: 6rem;
+                            font-weight: 700;
+                            line-height: 1;
+                            }
+
+                            .year-fg-text {
+                            position: absolute;
+                            left: 50%;
+                            top: 50%;
+                            transform: translate(-50%, -50%);
+                            color: var(--primary-pink);
+                            font-size: 5rem;
+                            font-weight: 700;
+                            line-height: 1;
+                            text-shadow: 10px 5px 10px rgba(41, 200, 189, 0.33);
+                            }
+
+                            .table-card {
+                            border-radius: 1.5rem;
+                            outline: 2px solid var(--primary-pink);
+                            margin-top: 2rem;
+                            }
+
+                            .table-header {
+                            background-color: white;
+                            border-radius: 999px;
+                            padding: 1rem 0;
+                            }
+
+                            .table-header .col-md-4 {
+                            border-left: 3px solid var(--primary-pink);
+                            }
+
+                            .table-header .col-md-4:first-child {
+                            border-left: none; /* No border on the first column in RTL */
+                            }
+
+                            .table-header-text {
+                            color: black;
+                            font-size: 1.5rem;
+                            font-weight: 600;
+                            line-height: 1;
+                            }
+
+
+                            .awards-section {
+                            background: white;
+                            border-radius: 24px;
+                            border: 2px solid #BE4383;
+                            backdrop-filter: blur(12px);
+                            padding: 24px 16px;
+                            margin-bottom: 16px;
+                            direction: ltr;
+                            }
+
+                            .awards-row {
+                            display: flex;
+                            align-items: center;
+                            min-height: 69px;
+                            border-bottom: 1px solid rgba(190, 67, 131, 0.2);
+                            }
+
+                            .awards-row:last-child {
+                            border-bottom: none;
+                            }
+
+                            .awards-item {
+                            flex: 1;
+                            padding: 8px 16px;
+                            display: flex;
+                            justify-content: flex-end;
+                            align-items: center;
+                            border-left: 3px solid #BF4786;
+                            }
+
+                            .awards-item:last-child {
+                            border-left: 3px solid #BE4383;
+                            padding-left: 32px;
+                            padding-right: 32px;
+                            }
+
+                            .awards-text {
+                            color: #103D46;
+                            font-size: 24px;
+                            font-weight: 600;
+                            line-height: 24px;
+                            text-align: right;
+                            }
+
+                            .multi-awards {
+                            display: flex;
+                            flex-direction: column;
+                            gap: 16px;
+                            align-items: flex-end;
+                            }
+
+                            .gallery-section {
+                            background: white;
+                            border-radius: 24px;
+                            border: 2px solid #BE4383;
+                            backdrop-filter: blur(12px);
+                            padding: 16px;
+                            margin-bottom: 50px;
+
+                            }
+
+                            .gallery-item {
+                            padding: 8px 32px;
+                            display: flex;
+                            flex-direction: column;
+                            align-items: center;
+                            gap: 8px;
+                            }
+
+                            .gallery-image {
+                            width: 370px;
+                            height: 246px;
+                            background: #f8f9fa;
+                            border-radius: 8px;
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+                            position: relative;
+                            overflow: hidden;
+                            }
+
+
+                            .gallery-text {
+                            color: #103D46;
+                            font-size: 24px;
+                            font-weight: 600;
+                            line-height: 24px;
+                            text-align: center;
+                            }
+
+                            .placeholder-img {
+                            width: 100%;
+                            height: 100%;
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+
+                            }
+
+                            @media (max-width: 768px) {
+                            .header-text {
+                            font-size: 20px;
+                            }
+
+                            .awards-text {
+                            font-size: 16px;
+                            }
+
+                            .gallery-text {
+                            font-size: 18px;
+                            }
+
+                            .gallery-image {
+                            width: 100%;
+                            max-width: 300px;
+                            height: 200px;
+                            }
+                            }
+
+
+                        </style>
+                    </head>
+                    <body>
+
+                        <!-- Hero Section -->
+                        <section class="hero-section">
+                            <div class="container-fluid h-100">
+                                <div class="row h-100 align-items-center">
+                                    <div class="col-lg-6 col-md-12 text-end">
+                                        <div class="hero-title">الجوائز</div>
+                                    </div>
+                                    <div class="col-lg-6 col-md-12">
+                                        <div class="hero-subtitle">
+                                            حصل على عدد كبير من الجوائز عن العروض التي قام بإخراجها في مختلف المهرجانات
+                                            الدولية و أهمها
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </section>
+
+                        <div style="     background: linear-gradient(0deg, var(--bg-yellow) 0%, white 50%, var(--bg-blue) 100%);"
+                             class="pb-4">
+                            <div class="container">
+                                <div class="row justify-content-start">
+                                    <!-- Header Section -->
+                                    <div class="col-12 col-lg-8 d-flex mt-5 justify-content-start align-items-center flex-lg-row flex-column gap-4 mb-5">
+                                        <div class="order-lg-2 d-flex align-items-center gap-4 text-end">
+                                            <div class="subtitle-text el-messiri">عن عرض</div>
+                                            <div class="title-text el-messiri">البوتقة</div>
+
+                                        </div>
+                                        <div class="order-lg-1 year-box d-flex justify-content-center align-items-center">
+                                            <div class="year-bg-text century-gothic">2004</div>
+                                            <div class="year-fg-text century-gothic">2004</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Main Card/Table Section -->
+                                <div class="row justify-content-center">
+                                    <div class="col-12 col-md-12 col-lg-12">
+                                        <div class="table-card">
+                                            <!-- Table Header -->
+                                            <div class="row mx-0 table-header d-flex flex-row-reverse text-center">
+                                                <div class="col-4 d-flex justify-content-center align-items-center py-2 px-3 border-start">
+                                                    <div class="table-header-text">المهرجان</div>
+                                                </div>
+                                                <div class="col-4 d-flex justify-content-center align-items-center py-2 px-3 border-start">
+                                                    <div class="table-header-text">المركز</div>
+                                                </div>
+                                                <div class="col-4 d-flex justify-content-center align-items-center py-2 px-3">
+                                                    <div class="table-header-text">الجائزة</div>
+                                                </div>
+                                            </div>
+
+                                            <!-- Table Content (Empty in the original image) -->
+
+
+                                        </div>
+                                    </div>
+                                </div>
+
+
+                                <!-- Main Card/Table Section -->
+
+                                <!-- Awards Section -->
+                                <div class="awards-section mt-4">
+                                    <div class="awards-row">
+                                        <div class="awards-item">
+                                            <div class="awards-text">المهرجان القومي للجامعات</div>
+                                        </div>
+                                        <div class="awards-item">
+                                            <div class="multi-awards">
+                                                <div class="awards-text">الثاني</div>
+                                                <div class="awards-text">الثاني</div>
+                                                <div class="awards-text">الثاني</div>
+                                                <div class="awards-text">الأول</div>
+                                                <div class="awards-text">الثالث</div>
+                                                <div class="awards-text">الأول</div>
+                                            </div>
+                                        </div>
+                                        <div class="awards-item">
+                                            <div class="multi-awards">
+                                                <div class="awards-text">أفضل عرض</div>
+                                                <div class="awards-text">إخراج</div>
+                                                <div class="awards-text">سينوغرافيا</div>
+                                                <div class="awards-text">تمثيل رجال</div>
+                                                <div class="awards-text">تمثيل رجال</div>
+                                                <div class="awards-text">تمثيل نساء</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Gallery Section -->
+                                <div class="gallery-section">
+                                    <div class="row">
+                                        <div class="col-lg-4 col-md-12">
+                                            <div class="gallery-item">
+                                                <div class="gallery-image">
+                                                    <div class="placeholder-img">
+                                                        <img src="/gamal_yaqout/static/src/images/gallery4.jpeg" alt="/"
+                                                             style=" width: 100%;
+"/>
+                                                    </div>
+                                                </div>
+                                                <div class="gallery-text">وصف للصورة</div>
+                                                <div class="gallery-text">وصف للصورة</div>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-lg-4 col-md-12">
+                                            <div class="gallery-item">
+                                                <div class="gallery-image">
+                                                    <div class="placeholder-img">
+                                                        <img src="/gamal_yaqout/static/src/images/gallery4.jpeg" alt="/"
+                                                             style=" width: 100%;
+"/>
+                                                    </div>
+                                                </div>
+                                                <div class="gallery-text">وصف للصورة</div>
+                                                <div class="gallery-text">وصف للصورة</div>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-lg-4 col-md-12">
+                                            <div class="gallery-item">
+                                                <div class="gallery-image">
+                                                    <div class="placeholder-img">
+                                                        <img src="/gamal_yaqout/static/src/images/gallery4.jpeg" alt="/"
+                                                             style=" width: 100%;
+"/>
+                                                    </div>
+                                                </div>
+                                                <div class="gallery-text">وصف للصورة</div>
+                                                <div class="gallery-text">وصف للصورة</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+
+                            </div>
+                        </div>
+
+                        <div class="container">
+                            <div class="row justify-content-start">
+                                <!-- Header Section -->
+                                <div class="col-12 col-lg-8 d-flex mt-5 justify-content-start align-items-center flex-lg-row flex-column gap-4 mb-5">
+                                    <div class="order-lg-2 d-flex align-items-center gap-4 text-end">
+                                        <div class="subtitle-text el-messiri">عن عرض</div>
+                                        <div class="title-text el-messiri">بيت الدمية</div>
+                                    </div>
+                                    <div class="order-lg-1 year-box d-flex justify-content-center align-items-center">
+                                        <div class="year-bg-text century-gothic">2006</div>
+                                        <div class="year-fg-text century-gothic">2006</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Main Card/Table Section -->
+                            <div class="row justify-content-center">
+                                <div class="col-12 col-md-12 col-lg-12">
+                                    <div class="table-card">
+                                        <!-- Table Header -->
+                                        <div class="row mx-0 table-header d-flex flex-row-reverse text-center">
+                                            <div class="col-4 d-flex justify-content-center align-items-center py-2 px-3 border-start">
+                                                <div class="table-header-text">المهرجان</div>
+                                            </div>
+                                            <div class="col-4 d-flex justify-content-center align-items-center py-2 px-3 border-start">
+                                                <div class="table-header-text">المركز</div>
+                                            </div>
+                                            <div class="col-4 d-flex justify-content-center align-items-center py-2 px-3">
+                                                <div class="table-header-text">الجائزة</div>
+                                            </div>
+                                        </div>
+
+                                        <!-- Table Content (Empty in the original image) -->
+
+
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <!-- Main Card/Table Section -->
+
+                            <!-- Awards Section -->
+                            <div class="awards-section mt-4">
+                                <div class="awards-row">
+                                    <div class="awards-item">
+                                        <div class="awards-text">المهرجان القومي للجامعات</div>
+                                    </div>
+                                    <div class="awards-item">
+                                        <div class="multi-awards">
+                                            <div class="awards-text">الثاني</div>
+                                            <div class="awards-text">الثاني</div>
+                                            <div class="awards-text">الثاني</div>
+
+                                        </div>
+                                    </div>
+                                    <div class="awards-item">
+                                        <div class="multi-awards">
+
+                                            <div class="awards-text">تمثيل رجال</div>
+                                            <div class="awards-text">تمثيل رجال</div>
+                                            <div class="awards-text">تمثيل نساء</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Gallery Section -->
+                            <div class="gallery-section">
+                                <div class="row">
+                                    <div class="col-lg-4 col-md-12">
+                                        <div class="gallery-item">
+                                            <div class="gallery-image">
+                                                <div class="placeholder-img">
+                                                    <img src="/gamal_yaqout/static/src/images/gallery4.jpeg" alt="/"
+                                                         style=" width: 100%;
+"/>
+                                                </div>
+                                            </div>
+                                            <div class="gallery-text">وصف للصورة</div>
+                                            <div class="gallery-text">وصف للصورة</div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-4 col-md-12">
+                                        <div class="gallery-item">
+                                            <div class="gallery-image">
+                                                <div class="placeholder-img">
+                                                    <img src="/gamal_yaqout/static/src/images/gallery4.jpeg" alt="/"
+                                                         style=" width: 100%;
+"/>
+                                                </div>
+                                            </div>
+                                            <div class="gallery-text">وصف للصورة</div>
+                                            <div class="gallery-text">وصف للصورة</div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-4 col-md-12">
+                                        <div class="gallery-item">
+                                            <div class="gallery-image">
+                                                <div class="placeholder-img">
+                                                    <img src="/gamal_yaqout/static/src/images/gallery4.jpeg" alt="/"
+                                                         style=" width: 100%;
+"/>
+                                                </div>
+                                            </div>
+                                            <div class="gallery-text">وصف للصورة</div>
+                                            <div class="gallery-text">وصف للصورة</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                        </div>
+
+                    </body>
+                </div>
+            </t>
+        </template>
+
+    </data>
+</odoo>

@@ -1,0 +1,328 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+        <template id="custom_footer_template" inherit_id="website.layout">
+            <xpath expr="//head" position="inside">
+                <!-- Add Font Awesome for Odoo 17 -->
+                <link rel="stylesheet"
+                      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+            </xpath>
+            <xpath expr="//footer" position="replace">
+                <style>
+                    body {
+
+                    min-height: 70vh;
+                    display: flex;
+                    flex-direction: column;
+                    }
+
+                    .main-content {
+                    flex: 1;
+                    padding: 3rem 0;
+                    }
+
+                    /* Footer Styles */
+                    .custom-footer {
+                    background-image: url('/gamal_yaqout/static/src/images/Group-4098.png');
+                    color: white;
+                    position: relative;
+                    overflow: hidden;
+                    }
+
+
+                    .custom-footer
+                    .footer-section-title {
+                    font-family:'El Messiri', serif;
+                    font-weight: 600;
+                    margin-bottom: 1.5rem;
+                    position: relative;
+                    padding-bottom: 0.5rem;
+                    color:#257484;
+                    }
+
+                    .footer-section-title::after {
+                    content: '';
+                    position: absolute;
+                    bottom: 0;
+                    left: 0;
+                    width: 80px;
+                    height: 3px;
+                    background: background: linear-gradient(90deg, #ff5757, #484848);;
+                    border-radius: 2px;
+                    }
+
+
+                    .footer-links {
+                    list-style: none;
+                    padding: 0;
+                    }
+
+                    .footer-links li {
+                    margin-bottom: 0.8rem;
+                    transition: transform 0.3s ease;
+                    }
+
+                    .footer-links li:hover {
+                    transform: translateX(10px);
+                    }
+
+                    .footer-links a {
+                    font-weight: 500;
+                    color:#257484;
+                    text-decoration: none;
+                    display: flex;
+                    align-items: center;
+                    padding: 0.5rem 0;
+                    transition: all 0.3s ease;
+                    border-radius: 5px;
+                    position: relative;
+                    font-size:22px;
+                    }
+                    .footer-links li a:hover {
+                    padding-right: 1rem;
+                    }
+
+                    .footer-links a:hover {
+                    color: #0c4b64;
+                    background: rgb(61 61 61 / 10%);
+                    padding-left: 1rem;
+                    }
+
+
+                    .form-control:focus {
+                    border-color: #4ecdc4;
+                    box-shadow: 0 0 0 0.2rem rgba(78, 205, 196, 0.25);
+                    }
+
+                    .btn-gradient {
+                    background: linear-gradient(45deg, #ff5757, #cb3d3d);
+                    border: none;
+                    color: white;
+                    font-weight: 600;
+                    transition: all 0.3s ease;
+                    position: relative;
+                    overflow: hidden;
+                    }
+
+                    .btn-gradient:hover {
+                    transform: translateY(-2px);
+                    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+                    color: white;
+                    }
+
+                    .btn-gradient::before {
+                    content: '';
+                    position: absolute;
+                    top: 0;
+                    left: -100%;
+                    width: 100%;
+                    height: 100%;
+                    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+                    transition: left 0.5s ease;
+                    }
+
+                    .btn-gradient:hover::before {
+                    left: 100%;
+                    }
+
+                    .social-btn {
+                    width: 45px;
+                    height: 45px;
+                    border-radius: 50%;
+                    background:#257484;
+                    border: 2px solid;
+                    color: white;
+                    display: flex ;
+                    align-items: center;
+                    justify-content: center;
+                    text-decoration: none;
+                    transition: all 0.3s
+                    ease;
+                    margin: 0 0.25rem;
+                    }
+
+                    .social-btn:hover {
+                    background: rgba(255, 255, 255, 0.2);
+                    transform: translateY(-3px) scale(1.1);
+                    border-color: #257484;;
+                    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+                    color: #257484;;
+                    }
+
+                    .footer-bottom {
+                    border-top: 1px solid rgba(255, 255, 255, 0.2);
+                    color: #b0b0b0;
+                    }
+
+                    .operated-link {
+                    color: white;
+                    text-decoration: none;
+                    font-weight: 500;
+                    transition: color 0.3s ease;
+                    font-size:16px;
+                    }
+
+                    .operated-link:hover {
+                    color: blue;
+                    }
+
+
+                    .brand-description {
+                    color: #e0e0e0;
+                    line-height: 1.6;
+                    font-size: 0.95rem;
+                    font-size: 1.2rem;
+                    }
+
+                    /* Responsive adjustments */
+                    @media (max-width: 768px) {
+                    .footer-section-title::after {
+                    width: 30px;
+                    }
+
+                    .nexus-brand {
+                    font-size: 1.5rem;
+                    text-align: center;
+                    }
+
+                    .social-buttons {
+                    justify-content: center !important;
+                    }
+                </style>
+
+
+                <!-- Footer -->
+                <footer class="custom-footer py-5">
+                    <div class="container">
+                        <div class="row g-4">
+
+                            <!-- Get in Touch Section -->
+                            <div class="col-lg-4 col-md-6 px-3">
+                                <h3 class="footer-section-title">للإتصال بنا</h3>
+                                <div class="newsletter-card ">
+                                    <div class="d-flex social-buttons">
+                                        <adiv class="social-btn" title="Twitter">
+                                            <i class="fa-brands fa-twitter" style="color: #ffffff;"></i>
+                                        </adiv>
+                                        <div class="social-btn" title="Facebook">
+                                            <i class="fa-brands fa-facebook-f" style="color: #ffffff;"></i>
+                                        </div>
+                                        <div class="social-btn" title="YouTube">
+                                            <i class="fa-brands fa-youtube" style="color: #ffffff;"></i>
+                                        </div>
+                                        <div class="social-btn" title="LinkedIn">
+                                            <i class="fa-brands fa-linkedin-in" style="color: #ffffff;"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="director">
+                                    <h3 class="footer-section-title mt-4 mb-1">عن المخرج</h3>
+                                    <ul class="footer-links">
+                                        <li>
+                                            <a href="/">الأعمال الإبداعية</a>
+                                        </li>
+                                        <li>
+                                            <a href="/">الأعمال الإخراجية</a>
+                                        </li>
+                                        <!--                                    <li>-->
+                                        <!--                                        <a href="/#partner">Our Partner</a>-->
+                                        <!--                                    </li>-->
+
+                                        <li>
+                                            <a href="/">الأعمال التمثيلية</a>
+                                        </li>
+                                        <!--                                    <li>-->
+                                        <!--                                        <a href="/contactus">Contact us</a>-->
+                                        <!--                                    </li> -->
+                                        <li>
+                                            <a href="/">التأليف المسرحى</a>
+                                        </li>
+
+                                        <li>
+                                            <a href="/h">دراماتورجيا النص</a>
+                                        </li>
+
+
+                                    </ul>
+                                </div>
+                            </div>
+                            <!-- Quick Links Section -->
+                            <div class="col-lg-4 col-md-6 px-3">
+                                <h3 class="footer-section-title">الأعمال الأكاديمية</h3>
+                                <ul class="footer-links">
+                                    <li>
+                                        <a href="/">کتب</a>
+                                    </li>
+                                    <li>
+                                        <a href="/">أبحاث</a>
+                                    </li>
+
+                                    <li>
+                                        <a href="/">مؤتمرات</a>
+                                    </li>
+
+                                    <li>
+                                        <a href="/">مقالات</a>
+                                    </li>
+
+
+                                </ul>
+                                <h3 class="footer-section-title mt-4 mb-1">المهرجانات المسرحية</h3>
+                                <ul class="footer-links">
+                                    <li>
+                                        <a href="/">تأسيس مهرجانات</a>
+                                    </li>
+
+                                </ul>
+                            </div>
+
+
+                            <!-- Quick Links Section -->
+                            <div class="col-lg-4 col-md-6 px-3">
+                                <ul class="footer-links">
+                                    <li>
+                                        <a href="#ourServices">الإنجازات</a>
+                                    </li>
+                                    <li>
+                                        <a href="/about_us">تكريمات</a>
+                                    </li>
+                                    <!--                                    <li>-->
+                                    <!--                                        <a href="/#partner">Our Partner</a>-->
+                                    <!--                                    </li>-->
+
+                                    <li>
+                                        <a href="#Testimonial">جوائز</a>
+                                    </li>
+                                    <!--                                    <li>-->
+                                    <!--                                        <a href="/contactus">Contact us</a>-->
+                                    <!--                                    </li> -->
+                                    <li>
+                                        <a href="#get-in-touch">Creation Group</a>
+                                    </li>
+
+
+                                    <li>
+                                        <a href="#get-in-touch">الرحلات</a>
+                                    </li>
+
+                                    <li>
+                                        <a href="#get-in-touch">Gallery</a>
+                                    </li>
+
+                                    <li>
+                                        <a href="#get-in-touch">الأخبار</a>
+                                    </li>
+                                </ul>
+                            </div>
+
+
+                        </div>
+                        <!-- Footer Bottom -->
+
+                    </div>
+                </footer>
+                <!-- Copyright End -->
+            </xpath>
+        </template>
+    </data>
+</odoo>

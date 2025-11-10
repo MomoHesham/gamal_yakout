@@ -1,0 +1,620 @@
+<?xml version="1.0"?>
+<odoo>
+    <data>
+        <template id="biography">
+            <t t-call="website.layout">
+                <div id="wrap">
+                    <head>
+                        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+                        <title>السيرة الذاتية</title>
+                        <!-- Google Fonts -->
+                        <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;700&amp;family=Noto+Sans+Arabic:wght@400;800&amp;display=swap"
+                              rel="stylesheet"/>
+
+                        <style>
+                            /* Base Styles */
+                            body {
+                            font-family: 'El Messiri', sans-serif;
+                            background: white;
+                            overflow-x: hidden;
+                            <!--                            direction: rtl;-->
+                            }
+
+                            /* Hero Section */
+                            .hero-section {
+                            position: relative;
+                            height: 90vh;
+                            min-height: 400px;
+                            background: url('/gamal_yaqout/static/src/images/bio.png') center/cover;
+                            display: flex;
+                            align-items: center;
+                            justify-content: space-between;
+                            padding: 2rem;
+                            direction: rtl;
+                            }
+
+                            .hero-subtitle {
+                            color: #D462BF;
+                            font-size: 2.5rem;
+                            font-weight: 400;
+                            text-align: center;
+                            line-height: 1.2;
+                            direction: rtl;
+                            }
+                            .hero-subtitle2 {
+                            color: white;
+                            font-size: 2.5rem;
+                            font-weight: 400;
+                            text-align: center;
+                            line-height: 1.2;
+                            direction: rtl;
+                            }
+
+                            .hero-title {
+                            color:#BE4383;
+                            font-size: 5.25rem;
+                            font-weight: 400;
+                            text-shadow: 0px 4px 4px rgba(255, 255, 255, 0.25);
+                            }
+
+                            /* Awards Section */
+                            .awards-section {
+                            position: relative;
+                            top: -25px;
+                            background: rgba(217, 217, 217, 0.65);
+                            box-shadow: 9px 9px 62px 23px #DCD8D4;
+                            }
+
+
+                            .awards-item {
+                            position: relative;
+                            margin-bottom: 0.5rem;
+                            }
+
+                            .awards-item::after {
+                            content: '';
+                            width: 12px;
+                            direction: rtl;
+                            height: 13px;
+                            background: #29C8BD;
+                            border-radius: 50%;
+                            position: absolute;
+                            right: -41px;
+                            top: 50%;
+                            transform: translateY(-50%);
+                            }
+                            .hero-section .col-lg-6.col-md-12 {
+                            align-self: start;
+                            padding-top: 8rem;
+                            }
+
+
+                            @media (max-width: 768px) {
+                            .hero-section {
+                            height: 78vh;
+                            min-height: 300px;
+                            flex-direction: column;
+                            text-align: center;
+                            padding: 1rem;
+                            }
+
+                            .hero-title {
+                            font-size: 3rem;
+                            margin-top: -4rem ;
+                            }
+
+                            .hero-subtitle {
+                            font-size: 1.8rem;
+                            order: 1;
+                            margin-top:-12rem;
+                            }
+
+                            .awards-content {
+                            font-size: 1.5rem;
+                            line-height: 2.5rem;
+                            }
+
+                            .gallery-title {
+                            font-size: 2.8rem;
+                            }
+                            .awards-item::after {
+                            right: -3rem;
+                            }
+                            .image-description {
+                            font-size: 1.2rem;
+                            line-height: 2rem;
+                            }
+
+                            }
+
+                            @media (max-width: 576px) {
+                            .hero-title {
+                            font-size: 2.2rem;
+                            margin-top:1rem;
+                            }
+
+
+                            .awards-content {
+                            font-size: 1.2rem;
+                            line-height: 2rem;
+                            }
+
+
+                            .gallery-title {
+                            font-size: 2.2rem;
+                            }
+
+                            .gallery-image {
+                            height: 200px;
+                            }
+
+                            .image-description {
+                            font-size: 1rem;
+                            line-height: 1.5rem;
+                            }
+
+                            .awards-item::after {
+                            right: 2px;
+                            }
+                            .awards-item {
+                            padding-right: 2rem;
+                            }
+                            }
+
+                            /* Additional responsive utilities */
+                            .container-custom {
+                            max-width: 1440px;
+                            margin: 0 auto;
+                            padding: 0 15px;
+                            }
+
+
+                            .contact-section {
+                            background: white;
+                            border-radius: 15px;
+                            box-shadow: -8px 10px 15px rgba(244, 240, 247, 0.8);
+                            border: 1px solid #29C8BD;
+                            padding: 2rem;
+                            margin: 2rem 0;
+                            }
+
+                            .contact-info {
+                            color: #257484;
+                            font-size: 1.1rem;
+                            margin-bottom: 1rem;
+                            }
+
+                            .contact-info strong {
+                            font-weight: 700;
+                            }
+
+                            .personal-data-section {
+                            background: linear-gradient(270deg, #29C8BD 0%, #65F1E7 100%);
+                            border-radius: 15px;
+                            box-shadow: -8px 10px 10px rgba(244, 240, 247, 0.25);
+                            padding: 3rem 2rem;
+                            margin: 2rem 0;
+                            }
+
+                            .section-title {
+                            font-family: 'El Messiri', sans-serif;
+                            color: white;
+                            font-size: clamp(2rem, 4vw, 3.75rem);
+                            font-weight: 400;
+                            text-align: center;
+                            margin-bottom: 2rem;
+                            }
+
+                            .education-section {
+                            background: white;
+                            border-radius: 15px;
+                            box-shadow: -8px 10px 15px rgba(244, 240, 247, 0.8);
+                            border: 1px solid #29C8BD;
+                            padding: 3rem 2rem;
+                            margin: 3rem 0;
+                            }
+
+                            .timeline {
+                            position: relative;
+
+                            }
+
+                            .timeline-item {
+                            position: relative;
+                            padding: 1.5rem 0 1.5rem 3rem;
+                            <!--            border-right: 2px solid #41D8CD;-->
+                            margin-bottom: 1rem;
+                            }
+
+                            .timeline-item:last-child {
+                            border-right: none;
+                            }
+
+                            .timeline-item::before {
+                            content: '';
+                            position: absolute;
+                            right: -11px;
+                            top: 2rem;
+                            width: 15px;
+                            height: 15px;
+                            background: #29C8BD;
+                            border-radius: 50%;
+                            }
+
+                            .timeline-content {
+                            color: #257484;
+                            font-family: 'El Messiri', sans-serif;
+                            font-size: 1rem;
+                            line-height: 1.8;
+                            text-align: right;
+                            }
+
+                            @media (max-width: 768px) {
+                            .hero-content {
+                            padding: 2rem 0;
+                            }
+
+                            .timeline-item {
+                            padding: 1rem 0 1rem 2rem;
+                            border-right: 2px solid #41D8CD;
+                            }
+
+                            .timeline-item::before {
+                            right: -11px;
+                            top: 1.5rem;
+                            }
+
+                            .contact-section {
+                            padding: 1.5rem;
+                            }
+
+                            .education-section {
+                            padding: 2rem 1rem;
+                            }
+                            }
+
+                            @media (max-width: 576px) {
+                            .main-title {
+                            font-size: 2.5rem;
+                            }
+
+                            .subtitle {
+                            font-size: 1.5rem;
+                            }
+
+                            .name-title {
+                            font-size: 1.2rem;
+                            }
+
+                            .contact-info {
+                            font-size: 0.9rem;
+                            text-align: right;
+                            }
+
+                            .timeline-content {
+                            font-size: 0.9rem;
+                            }
+                            }
+
+                            .fade-in {
+                            animation: fadeIn 1s ease-in-out;
+                            }
+
+                            @keyframes fadeIn {
+                            from { opacity: 0; transform: translateY(20px); }
+                            to { opacity: 1; transform: translateY(0); }
+                            }
+
+
+                            @media (min-width: 350px) and (max-width: 770px) {
+                            .f-rever {
+                            flex-direction: column-reverse !important;
+                            }
+                            .timeline-item{
+                            border-right:0px solid white;
+                            }
+                            }
+
+                            .num-calend {
+                            color: #29c8bd;
+                            font-size: 29px;
+                            font-weight: 600;
+
+                            }
+
+                        </style>
+                    </head>
+                    <body>
+                        <!-- Hero Section -->
+                        <section class="hero-section">
+                            <div class="container-fluid h-100">
+                                <div class="row h-100 align-items-center">
+                                    <div class="col-lg-6 col-md-12 text-center">
+                                        <div class="hero-title">االسيرة الذاتية</div>
+                                        <div class="hero-subtitle">
+                                            عن المخرج
+                                        </div>
+                                        <div class="hero-subtitle2 mt-4">
+                                            د. جمال السيد حسين محمد ياقوت
+                                        </div>
+                                    </div>
+
+
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Awards Section -->
+                        <section class="awards-section">
+
+                        </section>
+
+                        <!-- Contact Information -->
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-lg-4 col-md-12">
+                                    <div class="personal-data-section fade-in">
+                                        <h3 class="section-title">البيانات الشخصية</h3>
+                                    </div>
+                                </div>
+                                <div class="col-lg-8 col-md-12 col-sm-12">
+                                    <div class="contact-section fade-in">
+                                        <div class="row">
+                                            <div class="col-md-3"></div>
+                                            <div class="col-md-9 mb-3">
+                                                <div class="contact-info ">
+                                                    <strong>التليفون المحمول</strong>
+                                                    01000327777
+                                                </div>
+                                            </div>
+                                            <div class="col-md-3"></div>
+                                            <div class="col-md-9 mb-3">
+                                                <div class="contact-info ">
+                                                    <strong>التليفون الأرضى</strong>
+                                                    035757322
+                                                </div>
+                                            </div>
+                                            <div class="col-md-3"></div>
+                                            <div class="col-9 mb-3">
+                                                <div class="contact-info ">
+                                                  <strong>البريد الإليكترونى</strong> gamal.yakout@gmail.com
+
+                                                </div>
+                                            </div>
+                                            <div class="col-md-3"></div>
+                                            <div class="col-9">
+
+                                                <div class="contact-info ">
+                                                  <strong>الفيس بوك</strong> https://www.facebook.com/gamal.yakout
+
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+
+                        <!-- الوظيفة الحالية -->
+                        <div style="    background: #E5DEF9;">
+                            <div class="container">
+                                <div class="row f-rever">
+
+                                    <div class="col-lg-8 col-md-12">
+                                        <div class="col-12">
+                                            <div class="education-section fade-in">
+                                                <div class="timeline">
+                                                    <div class="timeline-item fade-in">
+                                                        <div class="timeline-content ms-4">
+                                                            دكتوراه في الإخراج المسرحى بنظام الساعات المعتمدة من جامعة
+                                                            الإسكندرية فى رسالة موضوعها "المخرج المسرحى، وأنماط الإنتاج
+                                                            المختلفة - رؤية فنية" . و هى دراسة تحليلية لآليات الإنتاج
+                                                            المسرحى فى مصر وإنجلترا وفرنسا، والسويد.
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="timeline-item fade-in">
+                                                        <div class="timeline-content ms-4">
+                                                            ماجستير في الإخراج المسرحى من جامعة الإسكندرية بتقدير
+                                                            "امتياز" في رسالة موضوعها "المخرج المسرحى وتعدد الرؤى
+                                                            الإخراجية لدراوا مس جوليا - دراسة تطبيقية مقارنة" مع التوصية
+                                                            بطبع الرسالة و تداولها بين الجامعات
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="timeline-item fade-in">
+                                                        <div class="timeline-content ms-4">
+                                                            تمهيدى ماجستير في علوم المسرح بتقدير عام "امتياز"
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="timeline-item fade-in">
+                                                        <div class="timeline-content ms-4">
+                                                            ليسانس آداب - قسم المسرح من جامعة الإسكندرية بتقدير عام "جيد
+                                                            جداً مع مرتبة الشرف"
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="timeline-item fade-in">
+                                                        <div class="timeline-content ms-4">
+                                                            بكالريوس تجارة قسم محاسبة من جامعة الإسكندرية بتقدير عام
+                                                            "جيد"
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-4 col-md-12">
+                                        <div class="personal-data-section fade-in">
+                                            <h3 class="section-title">الوظيفة الحالية</h3>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <!-- Education Section -->
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-lg-4 col-md-12">
+                                    <div class="personal-data-section fade-in">
+                                        <h3 class="section-title">المؤهلات العلمية</h3>
+                                    </div>
+                                </div>
+                                <div class="col-lg-8 col-md-12">
+                                    <div class="col-12">
+                                        <div class="education-section fade-in">
+                                            <div class="timeline">
+                                                <div class="timeline-item row fade-in">
+                                                    <div class="col-1 num-calend ">2008</div>
+                                                    <div class="timeline-content ms-4 col-md-10">
+                                                        دكتوراه في الإخراج المسرحى بنظام الساعات المعتمدة من جامعة
+                                                        الإسكندرية فى رسالة موضوعها "المخرج المسرحى، وأنماط الإنتاج
+                                                        المختلفة
+                                                        - رؤية فنية" . و هى دراسة تحليلية لآليات الإنتاج المسرحى فى مصر
+                                                        وإنجلترا وفرنسا، والسويد.
+                                                    </div>
+                                                </div>
+
+                                                <div class="timeline-item  row fade-in">
+                                                    <div class="col-1 num-calend ">2008</div>
+                                                    <div class="timeline-content ms-4 col-md-10">
+                                                        ماجستير في الإخراج المسرحى من جامعة الإسكندرية بتقدير
+                                                        "امتياز" في
+                                                        رسالة موضوعها "المخرج المسرحى وتعدد الرؤى الإخراجية لدراوا
+                                                        مس جوليا
+                                                        - دراسة تطبيقية مقارنة" مع التوصية بطبع الرسالة و تداولها
+                                                        بين
+                                                        الجامعات
+                                                    </div>
+                                                </div>
+
+
+                                                <div class="timeline-item  row fade-in">
+                                                    <div class="col-1 num-calend">2008</div>
+                                                    <div class="timeline-content ms-4 col-md-10">
+                                                        ماجستير في الإخراج المسرحى من جامعة الإسكندرية بتقدير
+                                                        "امتياز" في
+                                                        رسالة موضوعها "المخرج المسرحى وتعدد الرؤى الإخراجية لدراوا
+                                                        مس جوليا
+                                                        - دراسة تطبيقية مقارنة" مع التوصية بطبع الرسالة و تداولها
+                                                        بين
+                                                        الجامعات
+                                                    </div>
+                                                </div>
+
+                                                <div class="timeline-item  row fade-in">
+                                                    <div class="col-1 num-calend">2008</div>
+                                                    <div class="timeline-content ms-4 col-md-10">
+                                                        ماجستير في الإخراج المسرحى من جامعة الإسكندرية بتقدير
+                                                        "امتياز" في
+                                                        رسالة موضوعها "المخرج المسرحى وتعدد الرؤى الإخراجية لدراوا
+                                                        مس جوليا
+                                                        - دراسة تطبيقية مقارنة" مع التوصية بطبع الرسالة و تداولها
+                                                        بين
+                                                        الجامعات
+                                                    </div>
+                                                </div>
+
+                                                <div class="timeline-item  row fade-in">
+                                                    <div class="col-1 num-calend">2008</div>
+                                                    <div class="timeline-content ms-4 col-md-10">
+                                                        ماجستير في الإخراج المسرحى من جامعة الإسكندرية بتقدير
+                                                        "امتياز" في
+                                                        رسالة موضوعها "المخرج المسرحى وتعدد الرؤى الإخراجية لدراوا
+                                                        مس جوليا
+                                                        - دراسة تطبيقية مقارنة" مع التوصية بطبع الرسالة و تداولها
+                                                        بين
+                                                        الجامعات
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+
+                        <!-- Education Section -->
+                        <div class="container">
+                            <div class="row f-rever">
+
+                                <div class="col-lg-8 col-md-12">
+                                    <div class="col-12">
+                                        <div class="education-section fade-in">
+                                            <div class="timeline">
+                                                <div class="timeline-item row fade-in">
+                                                    <div class="col-1 num-calend ">2008</div>
+                                                    <div class="timeline-content ms-4 col-md-10">
+                                                        دكتوراه في الإخراج المسرحى بنظام الساعات المعتمدة من جامعة
+                                                        الإسكندرية فى رسالة موضوعها "المخرج المسرحى، وأنماط الإنتاج
+                                                        المختلفة
+                                                        - رؤية فنية" . و هى دراسة تحليلية لآليات الإنتاج المسرحى فى مصر
+                                                        وإنجلترا وفرنسا، والسويد.
+                                                    </div>
+                                                </div>
+
+                                                <div class="timeline-item  row fade-in">
+                                                    <div class="col-1 num-calend ">2008</div>
+                                                    <div class="timeline-content ms-4 col-md-10">
+                                                        ماجستير في الإخراج المسرحى من جامعة الإسكندرية بتقدير
+                                                        "امتياز" في
+                                                        رسالة موضوعها "المخرج المسرحى وتعدد الرؤى الإخراجية لدراوا
+                                                        مس جوليا
+                                                        - دراسة تطبيقية مقارنة" مع التوصية بطبع الرسالة و تداولها
+                                                        بين
+                                                        الجامعات
+                                                    </div>
+                                                </div>
+
+
+                                                <div class="timeline-item  row fade-in">
+                                                    <div class="col-1 num-calend">2008</div>
+                                                    <div class="timeline-content ms-4 col-md-10">
+                                                        ماجستير في الإخراج المسرحى من جامعة الإسكندرية بتقدير
+                                                        "امتياز" في
+                                                        رسالة موضوعها "المخرج المسرحى وتعدد الرؤى الإخراجية لدراوا
+                                                        مس جوليا
+                                                        - دراسة تطبيقية مقارنة" مع التوصية بطبع الرسالة و تداولها
+                                                        بين
+                                                        الجامعات
+                                                    </div>
+                                                </div>
+
+
+                                                <div class="timeline-item  row fade-in">
+                                                    <div class="col-1 num-calend">2008</div>
+                                                    <div class="timeline-content ms-4 col-md-10">
+                                                        ماجستير في الإخراج المسرحى من جامعة الإسكندرية بتقدير
+                                                        "امتياز" في
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4 col-md-12 f-rever">
+                                    <div class="personal-data-section fade-in">
+                                        <h3 class="section-title">التدرج المهنى في
+                                            مجال المسرح
+                                        </h3>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </body>
+                </div>
+            </t>
+        </template>
+
+    </data>
+</odoo>
